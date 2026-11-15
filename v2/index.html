@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MKAI | מוקדן בינה מלאכותית שעונה לכל שיחה — מוטי כץ</title>
+<meta name="description" content="מוקדן AI שעונה לטלפון של העסק בעברית, 24/7: קובע תורים, רושם הזמנות ומעביר אליכם סיכום. עובד גם מול לקוחות עם טלפון כשר. חייגו לדמו 077-222-3836.">
+<meta name="theme-color" content="#F4F6FB">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/design-tokens.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">דלגו לתוכן</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="#top" aria-label="MKAI, לראש העמוד"><span class="logo__mk">MK</span><span class="logo__ai">AI</span></a>
+    <nav aria-label="ניווט ראשי">
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#demo">נסו את המוקדן</a></li>
+        <li><a href="#calc">כמה זה עולה לכם</a></li>
+        <li><a href="#kosher">טלפון כשר</a></li>
+        <li><a href="#more">עוד שירותים</a></li>
+        <li><a href="#faq">שאלות</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm nav__cta" href="#contact">שיחת היכרות</a>
+    <button class="nav__burger" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO: the live call ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="hero__badge"><span class="pulse" aria-hidden="true"></span>הקו של הדמו פתוח עכשיו</p>
+      <h1 id="hero-title">כל שיחה לעסק נענית.<br>גם כשאתם עסוקים.</h1>
+      <p class="lead">מוקדן בינה מלאכותית שעונה לטלפון שלכם בעברית, קובע תורים, רושם הזמנות ושולח לכם סיכום — 24 שעות ביממה, גם ללקוחות שמתקשרים מטלפון כשר.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary btn--lg" href="tel:+972772223836">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          חייגו לדמו <span class="ltr">077-222-3836</span>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#calc">כמה שיחות אתם מפספסים?</a>
+      </div>
+      <p class="hero__note">בלי אפליקציה, בלי אינטרנט אצל הלקוח. שיחת טלפון רגילה.</p>
+    </div>
+
+    <div class="call" id="demo" aria-labelledby="call-title">
+      <h2 class="sr-only" id="call-title">נסו את המוקדן: בחרו עסק וענו לשיחה</h2>
+      <div class="call__pick" role="radiogroup" aria-label="סוג העסק לדמו">
+        <!-- chips rendered by js/call-demo.js -->
+      </div>
+      <div class="call__screen">
+        <div class="call__state" data-state="ringing">
+          <div class="call__ringer" aria-hidden="true"><span></span><span></span><span></span>
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <p class="call__who"><span class="js-caller">לקוחה חדשה</span><small>שיחה נכנסת ל<span class="js-biz">מספרה</span></small></p>
+          <button class="btn btn--answer" type="button" id="answer-btn">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            תנו למוקדן לענות
+          </button>
+        </div>
+        <div class="call__live" hidden>
+          <div class="call__bar"><span class="live-dot" aria-hidden="true"></span><span>המוקדן בשיחה</span><span class="ltr js-timer">00:00</span></div>
+          <div class="wave" aria-hidden="true" id="wave"></div>
+          <ol class="transcript" id="transcript" aria-live="polite" aria-label="תמליל השיחה"></ol>
+        </div>
+        <div class="call__done" hidden>
+          <p class="done__title">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            השיחה הסתיימה. זה הסיכום שקיבלתם:
+          </p>
+          <dl class="summary" id="summary"></dl>
+          <button class="btn btn--ghost btn--sm" type="button" id="replay-btn">עוד שיחה</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM: call log toggle ============ -->
+<section class="sec log-sec" aria-labelledby="log-title">
+  <div class="wrap log-grid">
+    <div>
+      <h2 id="log-title">ככה נראה יום רגיל<br>ביומן השיחות שלכם</h2>
+      <p class="lead">כשאתם עם לקוח, בנהיגה או אחרי שעות העבודה — הטלפון ממשיך לצלצל. מי שלא נענה, מתקשר למקום הבא ברשימה.</p>
+      <div class="switch" role="group" aria-label="השוואה">
+        <button type="button" class="switch__opt is-on" data-mode="before" aria-pressed="true">היום</button>
+        <button type="button" class="switch__opt" data-mode="after" aria-pressed="false">עם MKAI</button>
+      </div>
+      <p class="log-total" aria-live="polite"><strong class="js-log-count">5 מתוך 9</strong> <span class="js-log-label">שיחות לא נענו</span></p>
+    </div>
+    <ul class="log" id="call-log" aria-label="יומן שיחות לדוגמה"></ul>
+  </div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="sec calc-sec" id="calc" aria-labelledby="calc-title">
+  <div class="wrap">
+    <div class="calc">
+      <div class="calc__inputs">
+        <h2 id="calc-title">כמה כסף הולך<br>לתא הקולי?</h2>
+        <p class="calc__intro">הזיזו את הסמנים לפי העסק שלכם. החישוב קורה אצלכם בדפדפן ולא נשמר.</p>
+        <div class="field-range">
+          <label for="r-calls">שיחות נכנסות ביום</label>
+          <output for="r-calls" class="ltr" id="o-calls">15</output>
+          <input type="range" id="r-calls" min="2" max="100" step="1" value="15">
+        </div>
+        <div class="field-range">
+          <label for="r-missed">כמה מהן לא נענות</label>
+          <output for="r-missed" class="ltr" id="o-missed">30%</output>
+          <input type="range" id="r-missed" min="5" max="80" step="5" value="30">
+        </div>
+        <div class="field-range">
+          <label for="r-book">כמה מהמתקשרים הופכים ללקוחות</label>
+          <output for="r-book" class="ltr" id="o-book">40%</output>
+          <input type="range" id="r-book" min="5" max="90" step="5" value="40">
+        </div>
+        <div class="field-range">
+          <label for="r-value">שווי ממוצע של לקוח (₪)</label>
+          <output for="r-value" class="ltr" id="o-value">₪250</output>
+          <input type="range" id="r-value" min="50" max="5000" step="50" value="250">
+        </div>
+      </div>
+      <div class="calc__result" aria-live="polite">
+        <p class="calc__label">הכנסה שהולכת לאיבוד בחודש</p>
+        <p class="calc__big ltr" id="calc-lost">₪11,700</p>
+        <p class="calc__sub">מתוכה מוקדן AI יכול להחזיר בערך <strong class="ltr" id="calc-back">₪7,000–₪9,400</strong></p>
+        <ul class="calc__facts">
+          <li><span class="ltr" id="calc-missed-n">117</span> שיחות שלא נענות בחודש</li>
+          <li><span class="ltr" id="calc-cust-n">47</span> לקוחות פוטנציאליים שהלכו</li>
+        </ul>
+        <a class="btn btn--light btn--lg" href="#contact">בואו נעצור את זה</a>
+        <p class="calc__fine">הערכה בלבד, לפי 26 ימי עבודה בחודש, בהנחה שהמוקדן תופס 60%–80% מהשיחות שהיו הולכות לאיבוד.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT IT DOES ============ -->
+<section class="sec does-sec" aria-labelledby="does-title">
+  <div class="wrap">
+    <h2 id="does-title" class="sec-title">מה המוקדן עושה בשבילכם</h2>
+    <div class="does">
+      <article class="does__main">
+        <h3>עונה, מבין, ופועל</h3>
+        <p>הוא לא "תפריט קולי". הלקוח מדבר חופשי, והמוקדן מבין מה הוא רוצה: לקבוע תור, לשאול על מחיר, להזמין, או לדבר עם בן אדם.</p>
+        <div class="sms" aria-label="דוגמה להודעת סיכום שנשלחת לבעל העסק">
+          <p class="sms__from">MKAI · עכשיו</p>
+          <p class="sms__body">תור חדש: יוסי לוי, תספורת, מחר 16:00.<br>טלפון: 050-000-0000<br>ביקש להזכיר לו שעה לפני.</p>
+        </div>
+      </article>
+      <ul class="does__list">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div><h3>קובע תורים</h3><p>בודק מה פנוי ורושם ביומן שלכם.</p></div></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><div><h3>רושם הזמנות</h3><p>מה הזמינו, לאן, ומתי — בלי לפספס פרט.</p></div></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg><div><h3>עונה על שאלות</h3><p>שעות, מחירים, כתובת, חניה — מה שתלמדו אותו.</p></div></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg><div><h3>מעביר אליכם כשצריך</h3><p>שיחה דחופה או מסובכת עוברת ישר אליכם.</p></div></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><div><h3>שולח לכם סיכום</h3><p>אחרי כל שיחה: מי התקשר, מה רצה, מה נקבע.</p></div></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><h3>עובד מסביב לשעון</h3><p>גם בלילה, בשבת בצאת השבת ובחגים.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KOSHER / YEMOT ============ -->
+<section class="sec kosher-sec" id="kosher" aria-labelledby="kosher-title">
+  <div class="wrap kosher">
+    <div>
+      <h2 id="kosher-title">בנוי גם לציבור<br>שמדבר רק בטלפון</h2>
+      <p class="lead">הרבה מהלקוחות שלכם לא יכתבו בוואטסאפ ולא ימלאו טופס באתר. הם מתקשרים. אני בונה קווים חכמים על מערכת ימות המשיח — קווי מידע, הזמנות ושירות — שמדברים עם המתקשרים בעברית טבעית.</p>
+      <ul class="ticks">
+        <li>עובד מכל טלפון: כשר, קווי או נייד</li>
+        <li>אפשר לשלב תפריט מקשים רגיל עם שיחה חופשית</li>
+        <li>מחובר למערכות שכבר יש לכם בימות</li>
+      </ul>
+    </div>
+    <div class="pad" aria-labelledby="pad-title">
+      <h3 class="pad__title" id="pad-title">נסו את התפריט</h3>
+      <p class="pad__screen" id="pad-screen" aria-live="polite">שלום, הגעתם לקו המידע. לשעות פתיחה הקישו 1, להזמנה הקישו 2, לשיחה עם המוקדן החכם הקישו 3.</p>
+      <div class="pad__keys" id="pad-keys"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORE SERVICES ============ -->
+<section class="sec more-sec" id="more" aria-labelledby="more-title">
+  <div class="wrap">
+    <h2 id="more-title" class="sec-title">ומה עוד אפשר לבנות</h2>
+    <p class="lead sec-lead">אותה בינה מלאכותית, גם מחוץ לטלפון. ספרו לי מה חוזר על עצמו בעסק, ונבנה לזה פתרון.</p>
+    <div class="tabs">
+      <div class="tabs__list" role="tablist" aria-label="שירותים נוספים">
+        <button role="tab" id="t-web" aria-controls="p-web" aria-selected="true">אתרים</button>
+        <button role="tab" id="t-auto" aria-controls="p-auto" aria-selected="false" tabindex="-1">אוטומציות</button>
+        <button role="tab" id="t-bot" aria-controls="p-bot" aria-selected="false" tabindex="-1">בוטים</button>
+        <button role="tab" id="t-agent" aria-controls="p-agent" aria-selected="false" tabindex="-1">עוזר AI פנימי</button>
+        <button role="tab" id="t-media" aria-controls="p-media" aria-selected="false" tabindex="-1">וידאו וקריינות</button>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="p-web" aria-labelledby="t-web" tabindex="0">
+        <h3>אתר שמביא פניות</h3><p>אתר מהיר, נגיש ומותאם לנייד, שבנוי סביב פעולה אחת: שהלקוח ייצור קשר. כולל טופס פניות שמגיע אליכם.</p>
+        <p class="ex">למשל: דף נחיתה לקמפיין, אתר תדמית, קטלוג מוצרים.</p>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="p-auto" aria-labelledby="t-auto" tabindex="0" hidden>
+        <h3>העבודה השחורה קורית לבד</h3><p>חיבור בין המערכות שכבר יש לכם — טפסים, יומן, אקסל, מייל — כך שמידע עובר ביניהן בלי העתק-הדבק.</p>
+        <p class="ex">למשל: פנייה מהאתר נכנסת לטבלה, נשלח אישור ללקוח ותזכורת אליכם.</p>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="p-bot" aria-labelledby="t-bot" tabindex="0" hidden>
+        <h3>בוט שעונה בכתב</h3><p>בוט לאתר, לוואטסאפ או לטלגרם שעונה על שאלות, מסנן פניות ואוסף פרטים — באותו קול של העסק שלכם.</p>
+        <p class="ex">למשל: בוט שעונה על שאלות נפוצות ומעביר אליכם רק פניות רציניות.</p>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="p-agent" aria-labelledby="t-agent" tabindex="0" hidden>
+        <h3>עוזר שמכיר את העסק</h3><p>עוזר AI שלמד את המסמכים, המחירונים והנהלים שלכם, ועונה לצוות על כל שאלה תוך שניות.</p>
+        <p class="ex">למשל: "מה המדיניות שלנו להחזרות?" — ותשובה מדויקת מהנוהל.</p>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="p-media" aria-labelledby="t-media" tabindex="0" hidden>
+        <h3>תוכן שיווקי מהר</h3><p>סרטוני הסבר, קריינות לקו הטלפון ותוכן לרשתות — נוצרים בעזרת AI ונערכים ביד.</p>
+        <p class="ex">למשל: הודעת פתיחה מוקלטת לקו, או סרטון של 30 שניות על השירות.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS (a real sequence) ============ -->
+<section class="sec steps-sec" aria-labelledby="steps-title">
+  <div class="wrap">
+    <h2 id="steps-title" class="sec-title">מהשיחה הראשונה עד שהמוקדן עונה</h2>
+    <ol class="steps" id="steps">
+      <li><span class="steps__n ltr">1</span><h3>שיחת היכרות</h3><p>20 דקות בטלפון. מה העסק, מי מתקשר, ומה חשוב שהמוקדן יידע.</p></li>
+      <li><span class="steps__n ltr">2</span><h3>אני בונה</h3><p>מלמד את המוקדן את העסק: שירותים, מחירים, שעות ותסריטים.</p></li>
+      <li><span class="steps__n ltr">3</span><h3>אתם בודקים</h3><p>מתקשרים, מנסים לבלבל אותו, ואנחנו מתקנים עד שזה מרגיש נכון.</p></li>
+      <li><span class="steps__n ltr">4</span><h3>עולים לאוויר</h3><p>מפנים את הטלפון של העסק, ואני ממשיך ללוות ולשפר.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec about-sec" aria-labelledby="about-title">
+  <div class="wrap about">
+    <figure class="about__photo">
+      <div class="ph" role="img" aria-label="מקום לתמונה של מוטי כץ">תמונה של מוטי</div>
+    </figure>
+    <div>
+      <h2 id="about-title">נעים מאוד, מוטי כץ</h2>
+      <p class="lead">אני בונה בעצמי מערכות טלפון עם בינה מלאכותית על ימות המשיח, אתרים ואוטומציות. מה שמעניין אותי הוא לקחת טכנולוגיה מתקדמת ולהפוך אותה למשהו פשוט שעובד — גם לעסק קטן וגם ללקוחות בלי אינטרנט.</p>
+      <p>אין מוקד ואין "נציג מכירות". אתם מדברים איתי מהרגע הראשון ועד שהמערכת רצה.</p>
+      <a class="btn btn--primary" href="tel:+972548540122"><span>התקשרו אליי</span> <span class="ltr">054-854-0122</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq-sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-wrap">
+    <h2 id="faq-title" class="sec-title">שאלות שעסקים שואלים</h2>
+    <div class="faq" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact-sec" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div class="contact__copy">
+      <h2 id="contact-title">בואו נדבר על<br>הטלפון של העסק שלכם</h2>
+      <p class="lead">שיחת היכרות קצרה, בלי התחייבות. תספרו לי על העסק, ואגיד לכם בכנות אם ואיך מוקדן AI יעזור.</p>
+      <a class="contact__phone" href="tel:+972548540122"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="ltr">054-854-0122</span></a>
+    </div>
+    <form class="form" id="lead-form" novalidate>
+      <div class="field">
+        <label for="f-name">שם</label>
+        <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name">
+        <p class="field__err" id="e-name"></p>
+      </div>
+      <div class="field">
+        <label for="f-phone">טלפון לחזרה</label>
+        <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone" class="ltr-input">
+        <p class="field__err" id="e-phone"></p>
+      </div>
+      <div class="field">
+        <label for="f-biz">סוג העסק</label>
+        <input id="f-biz" name="business" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="f-msg">מה תרצו שהמוקדן יעשה? (לא חובה)</label>
+        <textarea id="f-msg" name="message" rows="3"></textarea>
+      </div>
+      <div class="field field--check">
+        <input type="checkbox" id="f-news" name="newsletter">
+        <label for="f-news">אשמח לקבל עדכונים מדי פעם (לא חובה)</label>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="f-web">אל תמלאו שדה זה</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn--primary btn--lg" type="submit">שליחה</button>
+      <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a class="logo" href="#top" aria-label="MKAI, לראש העמוד"><span class="logo__mk">MK</span><span class="logo__ai">AI</span></a>
+    <p>מוטי כץ, בינה מלאכותית לעסקים</p>
+    <nav aria-label="קישורים משפטיים"><a href="../accessibility.html">הצהרת נגישות</a></nav>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <a class="btn btn--primary" href="tel:+972772223836" tabindex="-1">חייגו לדמו</a>
+  <a class="btn btn--ghost" href="#contact" tabindex="-1">שיחת היכרות</a>
+</div>
+
+<script src="js/call-demo.js?v=2"></script>
+<script src="js/call-log.js?v=2"></script>
+<script src="js/calculator.js?v=2"></script>
+<script src="js/dialpad.js?v=2"></script>
+<script src="js/ui.js?v=2"></script>
+</body>
+</html>
