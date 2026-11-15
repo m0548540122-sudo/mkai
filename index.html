@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MKAI | בינה מלאכותית שעובדת בשבילך — מוטי כץ</title>
+  <meta name="description" content="MKAI — מוקדן AI טלפוני, קווי בינה מלאכותית בימות המשיח, אתרים, בוטים ואוטומציות לעסקים. עובד גם בטלפון כשר. מוטי כץ.">
+  <meta property="og:title" content="MKAI — בינה מלאכותית שעובדת בשבילך">
+  <meta property="og:description" content="מוקדן AI, קווים חכמים, אתרים ואוטומציות. גם לטלפון כשר.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta name="theme-color" content="#07070d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css?v=1">
+  <link rel="stylesheet" href="css/main.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#main">דלג לתוכן</a>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a href="#top" class="logo" aria-label="MKAI דף הבית">
+        <span class="logo__mark">MK</span><span class="logo__ai">AI</span>
+      </a>
+      <nav class="nav__links" aria-label="ניווט ראשי">
+        <a href="#services">שירותים</a>
+        <a href="#demo">דמו</a>
+        <a href="#how">איך זה עובד</a>
+        <a href="#about">עליי</a>
+        <a href="#faq">שאלות</a>
+      </nav>
+      <a class="btn btn--sm btn--grad" href="#contact">בואו נדבר</a>
+      <button class="nav__burger" aria-label="פתח תפריט" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero__in">
+        <p class="pill reveal"><span class="dot"></span> בינה מלאכותית · עברית מלאה · גם בטלפון כשר</p>
+        <h1 class="hero__title reveal">
+          הבינה המלאכותית<br>
+          <span class="grad-text" id="rotator">שעונה לטלפון שלך</span>
+        </h1>
+        <p class="hero__sub reveal">
+          מוקדן AI שעונה ללקוחות 24/7, קווים חכמים בימות המשיח, אתרים, בוטים ואוטומציות —
+          נבנים במיוחד לעסק שלך, מהר, ובעברית אמיתית.
+        </p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--grad btn--lg" href="#contact">קבעו שיחת היכרות</a>
+          <a class="btn btn--ghost btn--lg js-demo-call" href="#demo">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            שמעו דמו חי
+          </a>
+        </div>
+        <ul class="hero__chips reveal" aria-label="יתרונות">
+          <li>עונה 24/7</li><li>בלי אינטרנט אצל הלקוח</li><li>מחובר לימות המשיח</li><li>מותאם אישית</li>
+        </ul>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>מוקדן AI</span><span>✦</span><span>קווי ימות המשיח</span><span>✦</span><span>אתרים</span><span>✦</span><span>בוטים</span><span>✦</span><span>אוטומציות</span><span>✦</span><span>סוכני AI</span><span>✦</span><span>משחקים</span><span>✦</span><span>וידאו AI</span><span>✦</span>
+        <span>מוקדן AI</span><span>✦</span><span>קווי ימות המשיח</span><span>✦</span><span>אתרים</span><span>✦</span><span>בוטים</span><span>✦</span><span>אוטומציות</span><span>✦</span><span>סוכני AI</span><span>✦</span><span>משחקים</span><span>✦</span><span>וידאו AI</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">מה אני בונה</p>
+          <h2>כל מה שבינה מלאכותית<br><span class="grad-text">יכולה לעשות לעסק שלך</span></h2>
+        </header>
+        <div class="grid" id="services-grid"><!-- rendered by js/services.js --></div>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="section demo" id="demo">
+      <div class="wrap demo__in">
+        <div class="demo__text reveal">
+          <p class="eyebrow">דמו חי</p>
+          <h2>תתקשרו.<br><span class="grad-text">הבינה עונה.</span></h2>
+          <p class="lead">חייגו עכשיו לקו הדמו ודברו עם עוזר AI אמיתי בעברית — מכל טלפון, גם כשר. כך בדיוק ישמעו הלקוחות שלכם.</p>
+          <a class="demo__number js-demo-call" href="tel:+972772223836">
+            <span class="demo__pulse"></span>
+            <span><small>קו דמו</small><strong class="js-demo-num">077-222-3836</strong></span>
+          </a>
+          <ul class="checks">
+            <li>מקבל הזמנות, קובע תורים ועונה על שאלות</li>
+            <li>מעביר שיחה לאדם כשצריך</li>
+            <li>שולח לכם סיכום של כל שיחה</li>
+          </ul>
+        </div>
+        <div class="phone reveal" aria-label="המחשה של שיחה עם מוקדן AI">
+          <div class="phone__notch"></div>
+          <div class="phone__head">
+            <div class="phone__avatar"><span></span></div>
+            <div><strong>מוקדן AI</strong><small class="js-call-time">בשיחה · 00:00</small></div>
+          </div>
+          <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="chat" id="chat"><!-- js/demo-chat.js --></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">איך זה עובד</p>
+          <h2>מרעיון למערכת עובדת<br><span class="grad-text">בשלושה צעדים</span></h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">01</span><h3>שיחת היכרות</h3><p>מבינים מה העסק צריך, מה חוזר על עצמו, ואיפה הולך לאיבוד זמן וכסף.</p></li>
+          <li class="step reveal"><span class="step__n">02</span><h3>בנייה מהירה</h3><p>אני בונה, מחבר ובודק — מוקדן, קו, אתר או אוטומציה — עד שזה עובד חלק.</p></li>
+          <li class="step reveal"><span class="step__n">03</span><h3>עולים לאוויר</h3><p>המערכת עובדת בשבילכם מסביב לשעון, ואני ממשיך לשפר ולתמוך.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="wrap about__in">
+        <div class="about__card reveal">
+          <div class="about__mono">MK</div>
+          <div class="about__ring"></div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">עליי</p>
+          <h2>נעים מאוד,<br><span class="grad-text">מוטי כץ</span></h2>
+          <p class="lead">אני איש טכני שחי בינה מלאכותית יום-יום. אני בונה בעצמי מערכות טלפון קוליות עם AI על ימות המשיח, אתרים, משחקים ואוטומציות — ויודע לקחת טכנולוגיה מתקדמת ולהפוך אותה למשהו פשוט שעובד, גם לציבור בלי אינטרנט.</p>
+          <p class="lead">אצלי אין מוקד ואין "נציג". אתם מדברים איתי ישירות, מהרעיון ועד שזה רץ.</p>
+          <a class="btn btn--grad" href="#contact">דברו איתי</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap wrap--narrow">
+        <header class="sec-head reveal">
+          <p class="eyebrow">שאלות נפוצות</p>
+          <h2>שאלתם, <span class="grad-text">עניתי</span></h2>
+        </header>
+        <div class="faq" id="faq-list"><!-- js/faq.js --></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact__in">
+        <div class="reveal">
+          <p class="eyebrow">צור קשר</p>
+          <h2>יש לכם רעיון?<br><span class="grad-text">בואו נבנה אותו.</span></h2>
+          <p class="lead">השאירו פרטים ואחזור אליכם, או פשוט התקשרו.</p>
+          <a class="contact__phone" href="tel:+972548540122">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            <span class="js-phone">054-854-0122</span>
+          </a>
+        </div>
+        <form class="form reveal" id="lead-form" novalidate>
+          <label>שם מלא<input name="name" required autocomplete="name"></label>
+          <label>טלפון<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+          <label>מה תרצו לבנות?
+            <select name="service">
+              <option>מוקדן AI טלפוני</option><option>קו AI בימות המשיח</option><option>אתר / אפליקציה</option>
+              <option>בוט / אוטומציה</option><option>משהו אחר</option>
+            </select>
+          </label>
+          <label>ספרו בקצרה<textarea name="msg" rows="3"></textarea></label>
+          <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--grad btn--lg" type="submit">שליחה</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <a href="#top" class="logo"><span class="logo__mark">MK</span><span class="logo__ai">AI</span></a>
+      <p>© <span id="year"></span> MKAI · מוטי כץ · בינה מלאכותית לעסקים</p>
+      <a href="accessibility.html">הצהרת נגישות</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js?v=1"></script>
+  <script src="js/background.js?v=1"></script>
+  <script src="js/services.js?v=1"></script>
+  <script src="js/faq.js?v=1"></script>
+  <script src="js/demo-chat.js?v=1"></script>
+  <script src="js/form.js?v=1"></script>
+  <script src="js/main.js?v=1"></script>
+</body>
+</html>
