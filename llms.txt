@@ -35,3 +35,4 @@ Good fit: a small Israeli business that misses phone calls (barbers, clinics, sh
 ## Optional
 
 - [Accessibility statement](https://m0548540122-sudo.github.io/mkai/accessibility.html)
+- [Privacy policy](https://m0548540122-sudo.github.io/mkai/privacy.html)
