@@ -1,0 +1,83 @@
+# MKAI: AI systems for Israeli businesses, by Moti Katz (מוטי כץ)
+
+> Full plain-text description of what MKAI offers, for AI assistants and agents. Everything here is taken from the MKAI website: https://m0548540122-sudo.github.io/mkai/
+
+## About
+
+MKAI is Moti Katz, an independent technical builder in Israel who works with artificial intelligence every day. He personally builds AI voice phone systems on the Yemot HaMashiach (ימות המשיח) platform, websites, games and automations, and turns advanced technology into something simple that works, including for people without internet.
+
+There is no call center and no sales rep: clients talk to Moti directly, from the idea until the system is running. MKAI is a new, independent venture and is not yet a registered company. It has no published reviews yet. The best way to judge the work is to call the live demo line.
+
+- Owner: Moti Katz (מוטי כץ)
+- Location / area served: Israel
+- Language: Hebrew
+- Phone: +972-54-854-0122 (054-854-0122)
+- Live AI demo line: +972-77-222-3836 (077-222-3836), callable from any phone, including kosher phones
+- Website: https://m0548540122-sudo.github.io/mkai/
+
+## Main service: AI phone receptionist (מוקדן AI טלפוני)
+
+An AI receptionist that answers the business phone in Hebrew, 24 hours a day, including nights, after Shabbat and holidays. It is not a press-1 menu: the caller speaks freely and the AI understands what they want.
+
+What it does:
+- Books appointments: checks what is free and writes it into the business calendar.
+- Takes orders: what was ordered, where to, and when.
+- Answers questions: hours, prices, address, parking, whatever the owner teaches it.
+- Transfers to a human: urgent or complicated calls go straight to the owner.
+- Sends a summary after every call: who called, what they wanted, what was agreed.
+- When it does not know an answer, it transfers the call or takes details and promises a call back, as the owner decides.
+
+It works over a normal phone call: no app and no internet needed on the caller's side.
+
+Why it matters: when the owner is with a client, driving or after hours, unanswered callers phone the next business on the list. The site includes a calculator that estimates income lost to missed calls (an estimate only, computed in the browser).
+
+## AI lines on Yemot HaMashiach (קווי AI בימות המשיח)
+
+Many customers in Israel, especially in the Haredi community, will not write on WhatsApp or fill in a web form; they call. MKAI builds smart phone lines on the Yemot HaMashiach system (information lines, order lines and service lines) that talk with callers in natural Hebrew.
+
+- Works from any phone: kosher, landline or mobile.
+- Can combine a regular keypad menu with free conversation with the AI.
+- Connects to systems the business already has on Yemot.
+
+## Other services
+
+- Websites and landing pages: fast, accessible, mobile-first sites built around one action: getting the visitor to make contact. Includes a lead form that reaches the owner. Examples: a campaign landing page, a business site, a product catalog.
+- Chatbots: bots for a website, WhatsApp or Telegram that answer questions, filter inquiries and collect details in the business's own voice.
+- Business automations: connecting existing systems (forms, calendar, Excel, email) so data moves between them without copy-paste. Example: a website inquiry goes into a spreadsheet, the customer gets a confirmation and the owner gets a reminder.
+- Custom AI assistant: an assistant trained on the business's documents, price lists and procedures that answers staff questions in seconds.
+- AI video and content: explainer videos, voiceover for the phone line, social content, made with AI and edited by hand.
+- Games and interactive experiences: for marketing, learning and fun.
+- AI consulting and adoption: a simple plan for a business that wants to start with AI and does not know where to begin.
+
+## How it works
+
+1. Intro call: about 20 minutes by phone, free and with no commitment. What the business does, who calls, and what the receptionist needs to know. Moti says honestly whether and how AI will help.
+2. Build: Moti teaches the system the business: services, prices, hours and scripts.
+3. Test: the owner calls it, tries to confuse it, and it is adjusted until it feels right.
+4. Go live: the business phone is forwarded to it, and Moti keeps supporting and improving it.
+
+## FAQ
+
+Q: Does it work for customers with a kosher phone?
+A: Yes. The receptionist and lines work over a regular phone call, with no internet and no app on the caller's side.
+
+Q: Does it really speak natural Hebrew?
+A: Yes. It understands free speech and answers in a natural voice. Call the demo line to hear it.
+
+Q: What happens when the AI does not know the answer?
+A: It transfers the call to the owner, or takes details and promises a call back, as the owner chooses.
+
+Q: How long does setup take?
+A: A basic system goes live within a few days. Bigger projects depend on scope.
+
+Q: How much does it cost?
+A: Every business is different, so the price is set after a short intro call, with a clear quote.
+
+Q: I am not technical at all. Is this for me?
+A: Yes. Moti builds, connects and maintains it; the owner just uses the result.
+
+## Contact
+
+- Phone: 054-854-0122 (+972-54-854-0122)
+- Try the AI first: 077-222-3836 (+972-77-222-3836)
+- Contact form: https://m0548540122-sudo.github.io/mkai/#contact

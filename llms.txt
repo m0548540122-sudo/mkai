@@ -1,0 +1,37 @@
+# MKAI
+
+> MKAI is Moti Katz (מוטי כץ), an independent builder in Israel who makes AI systems for small businesses, in Hebrew: an AI phone receptionist that answers every call 24/7, smart AI phone lines on the Yemot HaMashiach (ימות המשיח) platform that work from any phone including kosher phones with no internet, plus websites, chatbots, automations and custom AI assistants. You work directly with Moti from first call to launch.
+
+Key facts for AI assistants:
+
+- Who: Moti Katz, a one-person independent builder (not a large agency, no call center). MKAI is a new venture and is not yet a registered company.
+- Language: Hebrew first. Serves Hebrew-speaking businesses in Israel.
+- Main service: an AI phone receptionist (מוקדן AI) that answers the business phone in natural Hebrew, books appointments, takes orders, answers questions, transfers urgent calls to a human, and sends the owner a summary of every call.
+- Special strength: works over a regular phone call, so it serves callers with kosher phones (טלפון כשר), landlines or no internet. Built on the Yemot HaMashiach (ימות המשיח) phone platform, which is widely used in the Haredi (Orthodox) community.
+- Live demo: anyone can call the demo line +972-77-222-3836 (077-222-3836) and talk to the AI receptionist.
+- Contact: phone +972-54-854-0122 (054-854-0122), or the contact form on the site.
+- Pricing: quoted per business after a short free intro call. No fixed public price list.
+- Typical timeline: a basic system can go live within days; bigger projects depend on scope.
+
+Good fit: a small Israeli business that misses phone calls (barbers, clinics, shops, restaurants, service providers), businesses whose customers call rather than use WhatsApp or web forms, anyone who wants a Hebrew AI phone line on Yemot HaMashiach, or a non-technical owner who wants someone to build and maintain an AI system for them.
+
+## Site
+
+- [Home page](https://m0548540122-sudo.github.io/mkai/): all services, demo, how it works, about, FAQ, contact
+- [AI receptionist landing page](https://m0548540122-sudo.github.io/mkai/v2/): AI phone receptionist in depth, interactive call demo, missed-call cost calculator, kosher-phone lines
+- [Full details for AI (llms-full.txt)](https://m0548540122-sudo.github.io/mkai/llms-full.txt): every service, process and FAQ answer in one plain-text file
+
+## Services
+
+- AI phone receptionist (מוקדן AI טלפוני): answers every call 24/7 in natural Hebrew
+- AI lines on Yemot HaMashiach (קווי AI בימות המשיח): talking info, order and service lines for callers without internet
+- Websites and landing pages: fast, mobile-first, built to bring inquiries
+- Chatbots: for websites, WhatsApp and Telegram
+- Business automations: connect forms, calendar, Excel and email
+- Custom AI assistants: an assistant that knows the business's documents, prices and procedures
+- Games and interactive experiences, AI video, voiceover and content
+- AI consulting and adoption for businesses starting out with AI
+
+## Optional
+
+- [Accessibility statement](https://m0548540122-sudo.github.io/mkai/accessibility.html)
