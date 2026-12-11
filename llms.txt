@@ -18,6 +18,7 @@ Good fit: a small Israeli business that misses phone calls (barbers, clinics, sh
 ## Site
 
 - [Home page](https://m0548540122-sudo.github.io/mkai/): all services, demo, how it works, about, FAQ, contact
+- [AI phone secretary sales page](https://m0548540122-sudo.github.io/mkai/mazkira.html): AI answering service for calls the owner misses; regular call from any phone incl. kosher phones; 14-day free trial; price quoted per business
 - [AI receptionist landing page](https://m0548540122-sudo.github.io/mkai/v2/): AI phone receptionist in depth, interactive call demo, missed-call cost calculator, kosher-phone lines
 - [Full details for AI (llms-full.txt)](https://m0548540122-sudo.github.io/mkai/llms-full.txt): every service, process and FAQ answer in one plain-text file
 

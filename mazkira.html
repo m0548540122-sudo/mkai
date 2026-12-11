@@ -2,132 +2,250 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>מזכירה טלפונית חכמה לעסק | MKAI</title>
-<meta name="description" content="מזכירה טלפונית חכמה בעברית לעסקים קטנים. עונה כשאתה עסוק, רושמת מי התקשר ולמה, וסגורה בשבת. עובדת גם עם לקוחות שמתקשרים מטלפון כשר. 14 יום ניסיון חינם.">
-<meta property="og:title" content="מזכירה טלפונית חכמה לעסק — MKAI">
+<meta name="description" content="מזכירה טלפונית חכמה בעברית לעסקים: מענה אוטומטי של בינה מלאכותית שעונה כשאתה עסוק ורושם מי התקשר ולמה. שיחה רגילה מכל טלפון, גם כשר. 14 יום ניסיון חינם.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:title" content="מזכירה טלפונית חכמה לעסק | MKAI">
 <meta property="og:description" content="אף שיחה לא הולכת לאיבוד. תתקשרו ותשמעו: 077-222-3836">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="MKAI">
+<meta property="og:url" content="https://m0548540122-sudo.github.io/mkai/mazkira.html">
 <meta name="theme-color" content="#07070d">
 <link rel="canonical" href="https://m0548540122-sudo.github.io/mkai/mazkira.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css?v=1">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:var(--fs-body);line-height:1.6}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-header.top a.brand{font-family:var(--font-head);font-weight:800;text-decoration:none;font-size:1.3rem}
-header.top a.call{font-size:.95rem;color:var(--text-2);text-decoration:none}
-.hero{padding:56px 0 40px;text-align:center}
-.eyebrow{display:inline-block;padding:6px 14px;border:1px solid var(--border);border-radius:99px;color:var(--text-2);font-size:.9rem;margin-bottom:22px}
-h1{font-family:var(--font-head);font-weight:800;font-size:clamp(2.2rem,5.6vw,4.2rem);line-height:1.12;letter-spacing:-.01em}
-h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:640px;margin:20px auto 0;color:var(--text-2);font-size:1.15rem}
-.demo{margin:36px auto 0;max-width:560px;padding:28px;border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-glow)}
-.demo p{color:var(--text-2)}
-.demo a.num{display:block;margin:10px 0 6px;font-family:var(--font-head);font-weight:800;font-size:clamp(2.2rem,7vw,3.4rem);letter-spacing:.04em;text-decoration:none;direction:ltr}
-.demo small{color:var(--text-3)}
-.btn{display:inline-block;margin-top:16px;padding:14px 26px;border-radius:99px;background:var(--grad);color:#0b0b12;font-weight:700;text-decoration:none}
-section{padding:56px 0}
-h2{font-family:var(--font-head);font-size:clamp(1.7rem,3.6vw,2.5rem);text-align:center;margin-bottom:28px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:22px}
-.card h3{font-size:1.15rem;margin-bottom:6px}
-.card p{color:var(--text-2);font-size:.98rem}
-.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--surface-2);margin-bottom:10px;font-family:var(--font-head)}
-.plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:stretch}
-.plan{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column}
-.plan.best{border-color:transparent;box-shadow:var(--shadow-glow);position:relative}
-.plan.best .tag{position:absolute;top:-13px;right:22px;background:var(--grad);color:#0b0b12;font-weight:700;font-size:.85rem;padding:3px 12px;border-radius:99px}
-.plan h3{font-size:1.25rem}
-.plan .sub{color:var(--text-2);font-size:.95rem;margin-bottom:14px}
-.price{font-family:var(--font-head);font-weight:800;font-size:2.4rem}
-.price span{font-size:1rem;font-weight:500;color:var(--text-2)}
-.plan ul{list-style:none;margin:14px 0 18px;flex:1}
-.plan li{padding:6px 0;border-bottom:1px solid var(--border);font-size:.97rem}
-.plan li:last-child{border:0}
-.plan .setup{color:var(--text-3);font-size:.9rem}
-.note{text-align:center;color:var(--text-3);font-size:.92rem;margin-top:18px}
-.offer{text-align:center;background:var(--grad-soft);border:1px solid var(--border);border-radius:var(--radius);padding:36px 22px}
-.offer h2{margin-bottom:10px}
-.offer p{color:var(--text-2);max-width:620px;margin:0 auto}
-details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px 20px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700}
-details p{color:var(--text-2);margin-top:8px}
-footer{padding:36px 0 60px;text-align:center;color:var(--text-3);font-size:.9rem}
-footer a{color:var(--text-2)}
-@media (prefers-reduced-motion:no-preference){.btn{transition:transform .2s var(--ease-spring)}.btn:hover{transform:translateY(-2px)}}
-</style>
+<link rel="stylesheet" href="css/mazkira.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://m0548540122-sudo.github.io/mkai/mazkira.html#page",
+   "url": "https://m0548540122-sudo.github.io/mkai/mazkira.html",
+   "name": "מזכירה טלפונית חכמה לעסק | MKAI",
+   "inLanguage": "he",
+   "isPartOf": {
+    "@id": "https://m0548540122-sudo.github.io/mkai/#site"
+   },
+   "about": {
+    "@id": "https://m0548540122-sudo.github.io/mkai/mazkira.html#service"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://m0548540122-sudo.github.io/mkai/mazkira.html#service",
+   "name": "מזכירה טלפונית חכמה",
+   "serviceType": "מענה טלפוני אוטומטי בבינה מלאכותית",
+   "description": "מענה אוטומטי בעברית לשיחות שבעל העסק לא ענה עליהן. אומר למתקשר שזה מענה אוטומטי, עונה על שאלות קבועות ורושם שם, טלפון וסיבת הפנייה. שיחה רגילה מכל טלפון, גם כשר.",
+   "provider": {
+    "@id": "https://m0548540122-sudo.github.io/mkai/#mkai"
+   },
+   "areaServed": "IL",
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "servicePhone": {
+     "@type": "ContactPoint",
+     "telephone": "+972772223836",
+     "name": "קו ההדגמה",
+     "availableLanguage": "he"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://m0548540122-sudo.github.io/mkai/mazkira.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "הלקוחות שלי מתקשרים מטלפון כשר. זה עובד?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "כן. זו שיחת טלפון רגילה, כמו לכל מספר אחר. עובד מכל טלפון, גם כשר וגם קווי, בלי אפליקציה ובלי אינטרנט."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "צריך להחליף את המספר של העסק?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "לא. מגדירים הפניית שיחות כשאתה לא עונה או תפוס. בודקים יחד שזה עובד אצל חברת הטלפון שלך לפני שמתחילים."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "הלקוחות יודעים שזו לא מזכירה אנושית?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "כן. זה מענה אוטומטי של בינה מלאכותית, והוא אומר את זה בתחילת כל שיחה, וגם שהפרטים נרשמים כדי לטפל בפנייה. ככה זה הוגן כלפי הלקוח."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "מה קורה בשבת?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "אפשר לסגור את הקו בשבת ובחג עם הודעה מתאימה. מגדירים את זה יחד בהקמה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "כמה זה עולה?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "תלוי בעסק ובכמות השיחות. מתקשרים, מספרים בקצרה על העסק, ומקבלים הצעה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "אפשר להפסיק?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "כן. מבטלים את הפניית השיחות, והמספר שלך נשאר בדיוק כמו שהיה."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">דלג לתוכן</a>
+
 <header class="top">
-  <a class="brand" href="./">MKAI</a>
-  <a class="call" href="tel:+972548540122">לדבר עם מוטי: 054-854-0122</a>
+  <div class="wrap top__in">
+    <a class="brand" href="./" aria-label="MKAI, לדף הבית">MKAI</a>
+    <a class="top__call" href="tel:+972548540122"><span class="lbl">לדבר איתנו </span><span class="ltr">054-854-0122</span></a>
+  </div>
 </header>
 
-<main>
-<div class="hero">
-  <span class="eyebrow">שיחה רגילה · עובד גם בטלפון כשר</span>
-  <h1>שיחה שלא ענית<br><span class="g">כבר לא הולכת לאיבוד</span></h1>
-  <p class="lead">מזכירה טלפונית חכמה שעונה בעברית כשאתה באמצע עבודה או בבית. רושמת מי התקשר ולמה, ואתה חוזר ללקוח בזמן שנוח לך. מחברים תוך 24 שעות.</p>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__in">
+      <div>
+        <h1 id="hero-title">שיחה שלא ענית <span>כבר לא הולכת לאיבוד.</span></h1>
+        <p class="hero__lead">מזכירה טלפונית חכמה: מענה אוטומטי של בינה מלאכותית שעונה בעברית כשאתה באמצע עבודה. היא רושמת מי התקשר ולמה, ואתה חוזר ללקוח כשנוח לך.</p>
 
-  <div class="demo">
-    <p>אל תאמינו לי. תתקשרו ותדברו איתה כאילו אתם לקוח:</p>
-    <a class="num" href="tel:+972772223836">077-222-3836</a>
-    <small>שיחת טלפון רגילה, מכל טלפון, גם כשר. בלי אפליקציה ובלי אינטרנט.</small><br>
-    <a class="btn" href="tel:+972772223836">להתקשר לקו ההדגמה</a>
-  </div>
-</div>
+        <div class="dial">
+          <p class="dial__label">רוצים לשמוע איך זה נשמע? תתקשרו ותדברו איתה כמו לקוח:</p>
+          <a class="dial__num" href="tel:+972772223836" aria-label="להתקשר לקו ההדגמה 077-222-3836">077-222-3836</a>
+          <div class="dial__actions">
+            <a class="btn btn--main" href="tel:+972772223836"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>להתקשר לקו ההדגמה</a>
+            <a class="btn btn--line" href="#trial">14 יום ניסיון חינם</a>
+          </div>
+          <ul class="dial__facts">
+            <li>שיחה רגילה מכל טלפון</li>
+            <li>גם מטלפון כשר</li>
+            <li>בלי אפליקציה ובלי אינטרנט</li>
+          </ul>
+        </div>
+      </div>
 
-<section>
-  <h2>למי זה מתאים</h2>
-  <div class="grid">
-    <div class="card"><h3>בעלי מקצוע</h3><p>חשמלאים, אינסטלטורים, מזגנים והובלות. הידיים עסוקות, והלקוח לא מחכה.</p></div>
-    <div class="card"><h3>חנויות</h3><p>ספרי קודש, ביגוד, סלולר כשר. שעות, מלאי, כתובת. בלי לעזוב את הקופה.</p></div>
-    <div class="card"><h3>קליניקות ומטפלים</h3><p>קלינאיות, ריפוי בעיסוק, פאות. לא עונים באמצע טיפול, ולא מפספסים פנייה.</p></div>
-    <div class="card"><h3>אולמות וקייטרינג</h3><p>בירורי תאריכים ומחירים, גם בערב, ורשימה מסודרת של מי לחזור אליו.</p></div>
-  </div>
-</section>
+      <figure class="call" id="call" data-state="answered">
+        <div class="call__switch" hidden role="group" aria-label="דוגמה לפי סוג עסק"></div>
+        <div class="call__screen">
+          <div class="call__head">
+            <span class="call__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></span>
+            <div>
+              <div class="call__title">שיחה נכנסת לעסק</div>
+              <div class="call__status">המזכירה ענתה</div>
+            </div>
+            <span class="call__time" aria-hidden="true"></span>
+          </div>
+          <ol class="call__lines">
+            <li class="line line--ai"><b>המזכירה</b>שלום, הגעתם לחשמלאי. זה מענה אוטומטי, ואני רושמת את הפרטים כדי שיחזרו אליכם. במה אפשר לעזור?</li>
+            <li class="line line--caller"><b>הלקוח</b>קפץ לי החשמל בכל הבית והוא לא עולה.</li>
+            <li class="line line--ai"><b>המזכירה</b>רשמתי. איך קוראים לך?</li>
+            <li class="line line--caller"><b>הלקוח</b>יוסי.</li>
+          </ol>
+          <div class="note">
+            <div class="note__head"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg>פנייה חדשה נרשמה</div>
+            <dl>
+              <dt>מי</dt><dd data-note="who">יוסי</dd>
+              <dt>מה</dt><dd data-note="what">החשמל קפץ בכל הבית</dd>
+              <dt>לחזור</dt><dd data-note="back">למספר שהתקשר</dd>
+            </dl>
+          </div>
+        </div>
+        <figcaption class="call__cap">דוגמה להמחשה. השמות בדוגמה בדויים.</figcaption>
+      </figure>
+    </div>
+  </section>
 
-<section>
-  <h2>איך זה עובד</h2>
-  <div class="grid">
-    <div class="card step"><b>1</b><h3>לא מחליפים מספר</h3><p>מגדירים שכשאתה לא עונה או תפוס, השיחה עוברת למזכירה.</p></div>
-    <div class="card step"><b>2</b><h3>היא עונה בעברית</h3><p>אומרת שזה מענה אוטומטי, עונה על שאלות קבועות, ורושמת שם, טלפון וסיבה.</p></div>
-    <div class="card step"><b>3</b><h3>אתה מקבל את הפרטים</h3><p>בדרך שנוחה לך. גם אם יש לך רק טלפון כשר, מתאימים יחד דרך שעובדת אצלך.</p></div>
-  </div>
-</section>
+  <section class="section" aria-labelledby="who-title">
+    <div class="wrap">
+      <h2 id="who-title">בשביל מי שהידיים שלו עסוקות</h2>
+      <p class="section__lead">כל עסק שהלקוחות שלו מתקשרים, ולא תמיד יש מי שיענה.</p>
+      <ul class="who__list">
+        <li><h3>בעלי מקצוע</h3><p>חשמלאים, אינסטלטורים, מזגנים והובלות. אתה על סולם, והלקוח לא מחכה.</p></li>
+        <li><h3>חנויות</h3><p>ספרי קודש, ביגוד, סלולר כשר. שעות פתיחה ושאלות קבועות, בלי לעזוב את הקופה.</p></li>
+        <li><h3>קליניקות ומטפלים</h3><p>קלינאיות, ריפוי בעיסוק, פאות. לא עונים באמצע טיפול, ולא מפספסים פנייה.</p></li>
+        <li><h3>אולמות וקייטרינג</h3><p>בירורי תאריכים, גם בערב, ורשימה מסודרת של מי לחזור אליו.</p></li>
+      </ul>
+    </div>
+  </section>
 
+  <section class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">איך זה עובד</h2>
+      <ol class="steps">
+        <li><h3>לא מחליפים מספר</h3><p>מגדירים שכשאתה לא עונה או תפוס, השיחה עוברת למזכירה.</p></li>
+        <li><h3>היא עונה בעברית</h3><p>אומרת שזה מענה אוטומטי, עונה על שאלות קבועות, ורושמת שם, טלפון וסיבה.</p></li>
+        <li><h3>אתה מקבל את הפרטים</h3><p>בדרך שנוחה לך. גם אם יש לך רק טלפון כשר, מתאימים יחד דרך שעובדת אצלך.</p></li>
+      </ol>
+    </div>
+  </section>
 
-<section>
-  <div class="offer">
-    <h2>14 יום ניסיון. חינם. בלי התחייבות.</h2>
-    <p>אחרי שבועיים מראים לך כמה שיחות היו הולכות לאיבוד ומי התקשר. ממשיך? מדברים על מחיר שמתאים לעסק שלך. לא ממשיך? מבטלים את ההפניה וזהו.</p>
-    <a class="btn" href="tel:+972548540122">לדבר עם מוטי ולהתחיל</a>
-  </div>
-</section>
+  <section class="section" id="trial" aria-labelledby="trial-title">
+    <div class="wrap">
+      <div class="trial__box">
+        <div>
+          <h2 id="trial-title">14 יום ניסיון. חינם, בלי התחייבות.</h2>
+          <p>אחרי שבועיים רואים יחד כמה שיחות היו הולכות לאיבוד ומי התקשר. ממשיכים? מדברים על מחיר שמתאים לעסק. לא ממשיכים? מבטלים את ההפניה וזהו.</p>
+        </div>
+        <a class="btn btn--main" href="tel:+972548540122"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>להתקשר ולהתחיל</a>
+      </div>
+    </div>
+  </section>
 
-<section>
-  <h2>שאלות</h2>
-  <details><summary>הלקוחות שלי מתקשרים מטלפון כשר. זה עובד?</summary><p>כן. זו שיחה סלולרית רגילה, כמו לכל מספר אחר. עובד מכל טלפון, גם כשר, בלי אפליקציה ובלי אינטרנט.</p></details>
-  <details><summary>צריך להחליף את המספר של העסק?</summary><p>לא. מגדירים הפניית שיחות כשאתה לא עונה. בודקים יחד שזה עובד אצל חברת הטלפון שלך לפני שמתחילים.</p></details>
-  <details><summary>הלקוחות יודעים שזו לא מזכירה אמיתית?</summary><p>כן. היא אומרת בתחילת כל שיחה שזה מענה אוטומטי ושהפרטים נרשמים כדי לטפל בפנייה. ככה זה הוגן כלפי הלקוח.</p></details>
-  <details><summary>מה קורה בשבת?</summary><p>אפשר לסגור את הקו בשבת ובחג עם הודעה מתאימה. מגדירים את זה יחד בהקמה.</p></details>
-  <details><summary>כמה זה עולה?</summary><p>תלוי בעסק ובכמות השיחות. מוטי יחזור אליך עם הצעה אחרי שיחה קצרה.</p></details>
-  <details><summary>אפשר לבטל?</summary><p>כן, בהודעה של חודש מראש. בלי קנסות.</p></details>
-</section>
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <h2 id="faq-title">שאלות</h2>
+      <div class="faq__list">
+        <details><summary>הלקוחות שלי מתקשרים מטלפון כשר. זה עובד?</summary><p>כן. זו שיחת טלפון רגילה, כמו לכל מספר אחר. עובד מכל טלפון, גם כשר וגם קווי, בלי אפליקציה ובלי אינטרנט.</p></details>
+        <details><summary>צריך להחליף את המספר של העסק?</summary><p>לא. מגדירים הפניית שיחות כשאתה לא עונה או תפוס. בודקים יחד שזה עובד אצל חברת הטלפון שלך לפני שמתחילים.</p></details>
+        <details><summary>הלקוחות יודעים שזו לא מזכירה אנושית?</summary><p>כן. זה מענה אוטומטי של בינה מלאכותית, והוא אומר את זה בתחילת כל שיחה, וגם שהפרטים נרשמים כדי לטפל בפנייה. ככה זה הוגן כלפי הלקוח.</p></details>
+        <details><summary>מה קורה בשבת?</summary><p>אפשר לסגור את הקו בשבת ובחג עם הודעה מתאימה. מגדירים את זה יחד בהקמה.</p></details>
+        <details><summary>כמה זה עולה?</summary><p>תלוי בעסק ובכמות השיחות. מתקשרים, מספרים בקצרה על העסק, ומקבלים הצעה.</p></details>
+        <details><summary>אפשר להפסיק?</summary><p>כן. מבטלים את הפניית השיחות, והמספר שלך נשאר בדיוק כמו שהיה.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  MKAI · מוטי · <a href="tel:+972548540122">054-854-0122</a> · <a href="privacy.html">פרטיות</a> · <a href="accessibility.html">נגישות</a>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="brand" href="./">MKAI</a>
+    <a href="tel:+972548540122" class="ltr">054-854-0122</a>
+    <a href="./">דף הבית</a>
+    <a href="privacy.html">פרטיות</a>
+    <a href="accessibility.html">נגישות</a>
+  </div>
 </footer>
+
+<div class="callbar">
+  <a class="callbar__num" href="tel:+972772223836" aria-label="קו ההדגמה 077-222-3836">077-222-3836</a>
+  <a class="btn btn--main" href="tel:+972772223836"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>לשמוע דוגמה</a>
 </div>
+
+<script src="js/mazkira-scripts.js?v=1"></script>
+<script src="js/mazkira-call.js?v=1"></script>
+<script src="js/mazkira-callbar.js?v=1"></script>
 </body>
 </html>

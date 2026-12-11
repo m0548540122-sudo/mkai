@@ -49,6 +49,12 @@ Many customers in Israel, especially in the Haredi community, will not write on 
 - Games and interactive experiences: for marketing, learning and fun.
 - AI consulting and adoption: a simple plan for a business that wants to start with AI and does not know where to begin.
 
+## AI phone secretary (מזכירה טלפונית חכמה)
+
+Page: https://m0548540122-sudo.github.io/mkai/mazkira.html
+
+An automatic AI answering service for calls the business owner does not pick up. The business keeps its number: unanswered or busy calls are forwarded to it. It says at the start of every call that it is an automatic answer, answers fixed questions the owner set, and takes the caller's name, phone and reason so the owner can call back. It is a regular phone call, so callers can use any phone, including kosher phones and landlines, with no app and no internet. It can be closed on Shabbat and holidays. Free 14-day trial with no commitment; the price is quoted per business. Demo line: 077-222-3836.
+
 ## How it works
 
 1. Intro call: about 20 minutes by phone, free and with no commitment. What the business does, who calls, and what the receptionist needs to know. Moti says honestly whether and how AI will help.
