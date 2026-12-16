@@ -1,0 +1,153 @@
+/* Site nav: fixed, transparent over the hero, solid (no blur) after scroll. */
+.nav {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 80;
+  border-block-end: 1px solid transparent;
+  transition: background-color var(--dur-2) ease, border-color var(--dur-2) ease;
+}
+.nav.is-scrolled,
+html.nav-open .nav {
+  background-color: var(--night);
+  border-block-end-color: var(--line);
+}
+
+.nav__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s5);
+  min-block-size: var(--nav-h);
+  transition: min-block-size var(--dur-2) var(--ease-out);
+}
+.nav.is-scrolled .nav__bar { min-block-size: 60px; }
+
+.nav__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-block-size: 44px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.375rem;
+  letter-spacing: 0.01em;
+  direction: ltr;
+}
+.nav__mark { inline-size: 34px; block-size: auto; color: var(--aurora); }
+.nav__logo:hover .nav__mark { color: var(--ice); }
+
+.nav__menu { margin-inline-start: auto; }
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+}
+.nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: var(--s4);
+  border-radius: var(--r-pill);
+  color: var(--muted);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--dur-1) ease, background-color var(--dur-1) ease;
+}
+.nav__link:hover { color: var(--text); background-color: color-mix(in srgb, var(--text) 6%, transparent); }
+.nav__link.is-active,
+.nav__link[aria-current="location"] { color: var(--text); }
+.nav__link.is-active::after,
+.nav__link[aria-current="location"]::after {
+  content: "";
+  position: absolute;
+  inset-inline: var(--s4);
+  inset-block-end: 6px;
+  block-size: 2px;
+  border-radius: 2px;
+  background: var(--aurora);
+}
+
+.nav__cta { flex: none; }
+
+.nav__toggle {
+  display: none;
+  position: relative;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+}
+.nav__toggle-line {
+  position: absolute;
+  inset-inline-start: 12px;
+  inline-size: 18px;
+  block-size: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform var(--dur-2) var(--ease-out);
+}
+.nav__toggle-line:first-child { inset-block-start: 17px; }
+.nav__toggle-line:last-child { inset-block-start: 24px; }
+.nav__toggle[aria-expanded="true"] .nav__toggle-line:first-child { transform: translateY(3.5px) rotate(45deg); }
+.nav__toggle[aria-expanded="true"] .nav__toggle-line:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+
+/* ---------- mobile ---------- */
+@media (max-width: 860px) {
+  .nav__bar { gap: var(--s3); }
+  .nav__logo { margin-inline-end: auto; }
+  .nav__cta { padding-inline: var(--s4); }
+
+  /* With JS: links live in a drop-down panel behind the toggle. */
+  html.js .nav__toggle { display: inline-grid; }
+  html.js .nav__menu {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-start: var(--nav-h);
+    margin: 0;
+    padding: var(--s4) var(--gutter) var(--s6);
+    background: var(--night);
+    border-block-end: 1px solid var(--line);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity var(--dur-2) var(--ease-out), transform var(--dur-2) var(--ease-out), visibility 0s linear var(--dur-2);
+  }
+  html.js .nav.is-scrolled .nav__menu { inset-block-start: 60px; }
+  html.js.nav-open .nav__menu {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition-delay: 0s;
+  }
+  html.js .nav__links { flex-direction: column; align-items: stretch; gap: 0; }
+  html.js .nav__link {
+    display: flex;
+    min-block-size: 56px;
+    padding-inline: var(--s2);
+    border-radius: 0;
+    border-block-end: 1px solid var(--line);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.375rem;
+    color: var(--text);
+  }
+  html.js .nav__link.is-active::after { inset-inline: var(--s2) auto; inline-size: 28px; inset-block-end: 10px; }
+
+  /* Without JS: links wrap into a second row so they stay reachable. */
+  html:not(.js) .nav__bar { flex-wrap: wrap; padding-block: var(--s2); }
+  html:not(.js) .nav__menu { order: 3; flex-basis: 100%; margin: 0; overflow-x: auto; }
+}
+
+@media (max-width: 380px) {
+  .nav__cta span { font-size: 0.875rem; }
+  .nav__cta .btn__icon { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav, .nav__bar, html.js .nav__menu, .nav__toggle-line { transition: none !important; }
+}

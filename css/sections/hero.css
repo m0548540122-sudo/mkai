@@ -1,0 +1,226 @@
+/* MKAI hero — voice aurora. Every selector scoped under .hero */
+
+.hero {
+  --orb-x: 50%;
+  --orb-y: 24%;
+  --orb-r: min(34vw, 19svh);
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  overflow: clip;
+  background: var(--ink);
+}
+
+/* ---------- stage: shader + CSS aurora fallback + scrim ---------- */
+.hero__stage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  transform-origin: 50% 40%;
+  pointer-events: none;
+}
+
+/* static aurora (no JS / no WebGL / context lost) */
+.hero__stage::before {
+  content: "";
+  position: absolute;
+  inset: -4%;
+  background:
+    /* rim of the orb */
+    radial-gradient(circle at var(--orb-x) var(--orb-y),
+      transparent 0 calc(var(--orb-r) * 0.9),
+      color-mix(in oklab, var(--aurora) 55%, transparent) var(--orb-r),
+      color-mix(in oklab, var(--violet) 18%, transparent) calc(var(--orb-r) * 1.12),
+      transparent calc(var(--orb-r) * 1.45)),
+    /* light pooling inside the orb */
+    radial-gradient(circle at calc(var(--orb-x) - 4%) calc(var(--orb-y) - 5%),
+      color-mix(in oklab, var(--aurora) 34%, transparent) 0,
+      transparent calc(var(--orb-r) * 0.95)),
+    radial-gradient(circle at calc(var(--orb-x) + 5%) calc(var(--orb-y) + 6%),
+      color-mix(in oklab, var(--violet) 52%, transparent) 0,
+      transparent calc(var(--orb-r) * 1.05)),
+    /* the voice ribbon, flattened */
+    radial-gradient(ellipse calc(var(--orb-r) * 2.6) calc(var(--orb-r) * 0.16) at var(--orb-x) var(--orb-y),
+      color-mix(in oklab, var(--ice) 40%, transparent) 0, transparent 100%),
+    /* wide violet halo + faint polar sky */
+    radial-gradient(circle at var(--orb-x) var(--orb-y),
+      color-mix(in oklab, var(--violet) 16%, transparent) 0, transparent calc(var(--orb-r) * 2.4)),
+    radial-gradient(ellipse 70% 26% at 55% 8%,
+      color-mix(in oklab, var(--aurora) 9%, transparent) 0, transparent 100%);
+  filter: blur(6px);
+  transition: opacity 1.6s var(--ease-out);
+}
+.hero.is-gl .hero__stage::before { opacity: 0; }
+
+.hero__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0;
+  transition: opacity 0.9s var(--ease-out);
+}
+.hero.is-gl .hero__canvas { opacity: 1; }
+
+/* scrim: keeps text crisp; mobile text sits low, so the scrim rises from the bottom */
+.hero__stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top,
+      var(--ink) 0%,
+      color-mix(in oklab, var(--ink) 86%, transparent) 30%,
+      color-mix(in oklab, var(--ink) 40%, transparent) 52%,
+      transparent 66%);
+}
+
+/* ---------- content ---------- */
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-block: clamp(6rem, 14vh, 9rem) clamp(4.5rem, 10vh, 7rem);
+}
+
+.hero__content { max-inline-size: 40rem; }
+
+.hero__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.75rem, 1.2rem + 6vw, 6rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  text-wrap: balance;
+  text-shadow: 0 2px 40px color-mix(in oklab, var(--ink) 70%, transparent);
+}
+.hero__title-b {
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  color: var(--aurora);
+}
+/* SplitText masks: room for Hebrew ascenders (ל) so the reveal never clips them */
+.hero .hero__line-mask { padding-block: 0.1em; margin-block: -0.1em; }
+
+.hero__sub {
+  margin-block: var(--s5) 0;
+  max-inline-size: 34ch;
+  font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.3125rem);
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  margin-block-start: var(--s6);
+}
+.hero__ctas .btn { min-block-size: 3.25rem; }
+
+/* live voice line */
+.hero__voice {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  margin-block-start: var(--s6);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.hero__wave {
+  inline-size: 9.5rem;
+  block-size: auto;
+  overflow: visible;
+  color: var(--ink);
+}
+.hero__wave-path {
+  fill: none;
+  stroke: url(#hero-wave-grad);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hero__wave-stop--violet { stop-color: var(--violet); }
+.hero__wave-stop--aurora { stop-color: var(--aurora); }
+.hero__wave-stop--ice { stop-color: var(--ice); }
+
+.hero__voice-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.hero__voice-dot {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--aurora);
+  box-shadow: 0 0 0 0 color-mix(in oklab, var(--aurora) 60%, transparent);
+  animation: hero-dot 2.4s var(--ease-out) infinite;
+}
+@keyframes hero-dot {
+  0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--aurora) 55%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 0.6rem color-mix(in oklab, var(--aurora) 0%, transparent); }
+}
+
+/* scroll cue: a thin line with light travelling down it */
+.hero__cue {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  inset-block-end: var(--s5);
+  inset-inline: 0;
+  margin-inline: auto;
+  inline-size: 1px;
+  block-size: 3.5rem;
+  overflow: hidden;
+  background: var(--line);
+}
+.hero__cue-line {
+  display: block;
+  inline-size: 100%;
+  block-size: 45%;
+  background: linear-gradient(to bottom, transparent, var(--aurora));
+  transform: translateY(-100%);
+  animation: hero-cue 2.6s var(--ease-in-out) infinite;
+}
+@keyframes hero-cue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(240%); }
+}
+
+/* ---------- desktop: text on the RTL start (right), orb left of centre ---------- */
+@media (min-width: 900px) and (min-aspect-ratio: 21/20) {
+  .hero {
+    --orb-x: 29%;
+    --orb-y: 50%;
+    --orb-r: min(20vw, 28vh);
+  }
+  .hero__inner { justify-content: center; padding-block: 7rem 6rem; }
+  .hero__cue { display: block; }
+  .hero__stage::after {
+    background:
+      linear-gradient(to left,
+        color-mix(in oklab, var(--ink) 82%, transparent) 0%,
+        color-mix(in oklab, var(--ink) 62%, transparent) 30%,
+        color-mix(in oklab, var(--ink) 18%, transparent) 50%,
+        transparent 62%),
+      linear-gradient(to top, var(--ink) 0%, transparent 18%);
+  }
+  .hero__sub { max-inline-size: 36ch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__voice-dot, .hero__cue-line { animation: none; }
+  .hero__cue-line { transform: none; }
+  .hero__stage::before, .hero__canvas { transition: none; }
+}

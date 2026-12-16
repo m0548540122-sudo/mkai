@@ -1,0 +1,92 @@
+/* #process: 4 real steps on a voice-wave line that draws on scroll. */
+.process { background: var(--ink); }
+.process__track { position: relative; }
+
+.process__wave { display: none; inline-size: 100%; block-size: auto; overflow: visible; }
+.process__path-bg { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.process__path {
+  fill: none;
+  stroke: var(--aurora);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.process__node {
+  fill: var(--ink);
+  stroke: var(--aurora);
+  stroke-width: 2.5;
+  transition: fill var(--dur-2) ease, stroke var(--dur-2) ease;
+}
+
+.process__steps { counter-reset: none; display: grid; gap: var(--s7); }
+.process__step {
+  position: relative;
+  display: grid;
+  gap: var(--s3);
+  align-content: start;
+  padding-inline-start: var(--s7);
+}
+.process__num {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(3rem, 2rem + 3vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--aurora);
+  font-variant-numeric: tabular-nums;
+  transition: color var(--dur-3) var(--ease-out), -webkit-text-stroke-color var(--dur-3) var(--ease-out);
+}
+.process__title { font-size: var(--fs-h3); color: var(--text); }
+.process__text { color: var(--muted); max-inline-size: 30ch; }
+
+/* mobile rail on the inline-start edge */
+.process__rail {
+  position: absolute;
+  inset-block: 0.75rem 0.5rem;
+  inset-inline-start: 7px;
+  inline-size: 2px;
+  background: var(--line-strong);
+  border-radius: 2px;
+}
+.process__rail-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--aurora);
+  border-radius: inherit;
+  transform-origin: top center;
+}
+.process__step::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.9rem;
+  inline-size: 16px;
+  block-size: 16px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 2.5px solid var(--aurora);
+  transition: background-color var(--dur-2) ease, box-shadow var(--dur-2) ease;
+}
+
+/* Animated state (JS adds .process--anim; without JS or with reduced motion all is drawn) */
+.process--anim .process__path { stroke-dashoffset: 1; }
+.process--anim .process__node { stroke: var(--line-strong); }
+.process--anim .process__node.is-on { stroke: var(--aurora); fill: var(--aurora); }
+.process--anim .process__num { color: transparent; -webkit-text-stroke: 1.5px var(--line-strong); }
+.process--anim .process__step.is-on .process__num { color: var(--aurora); -webkit-text-stroke-color: transparent; }
+.process--anim .process__step::before { border-color: var(--line-strong); }
+.process--anim .process__step.is-on::before {
+  border-color: var(--aurora);
+  background: var(--aurora);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--aurora) 18%, transparent);
+}
+.process--anim .process__rail-fill { transform: scaleY(0); }
+
+@media (min-width: 900px) {
+  .process__wave { display: block; margin-block-end: var(--s5); }
+  .process__rail, .process__step::before { display: none; }
+  .process__steps { grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .process__step { padding-inline: var(--s5); justify-items: center; text-align: center; }
+  .process__text { margin-inline: auto; }
+}

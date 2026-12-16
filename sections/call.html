@@ -1,0 +1,111 @@
+<section id="call" data-module="call-sim" class="call section" aria-labelledby="call-title">
+  <svg class="call__sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="call-i-barber" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.5 20 17M8.6 16.5 20 7M13.5 12h.01"/></symbol>
+    <symbol id="call-i-tooth" viewBox="0 0 24 24"><path d="M7.5 3.5c-2.6 0-4 2-4 4.6 0 2.4 1.2 3.6 1.7 6 .5 2.6.8 6.4 2.6 6.4 1.6 0 1.7-3.4 2.4-5 .4-.9.9-1.3 1.8-1.3s1.4.4 1.8 1.3c.7 1.6.8 5 2.4 5 1.8 0 2.1-3.8 2.6-6.4.5-2.4 1.7-3.6 1.7-6 0-2.6-1.4-4.6-4-4.6-1.9 0-2.8 1.2-4.5 1.2S9.4 3.5 7.5 3.5Z"/></symbol>
+    <symbol id="call-i-pizza" viewBox="0 0 24 24"><path d="M12 21 3.2 6.4A15 15 0 0 1 20.8 6.4Z"/><path d="M5 9.4a12 12 0 0 1 14 0"/><circle cx="10" cy="11.5" r="1"/><circle cx="14" cy="13" r="1"/><circle cx="12" cy="16.5" r="1"/></symbol>
+    <symbol id="call-i-bike" viewBox="0 0 24 24"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5 9 9h7l2.5 7.5M9 9l3.5 7.5H5.5M14 5.5h2.5L18.5 16.5"/></symbol>
+    <symbol id="call-i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="call-i-play" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4v4.5H8"/></symbol>
+    <symbol id="call-i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></symbol>
+    <symbol id="call-i-doc" viewBox="0 0 24 24"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8.5h5M9 12.5h6.5M9 16h4.5"/></symbol>
+  </svg>
+
+  <div class="wrap">
+    <header class="section__head call__head">
+      <h2 id="call-title" class="h2">תשמעו איך זה נשמע</h2>
+      <p class="lead">בחרו סוג עסק ותראו שיחה אמיתית מתנהלת, מההלו ועד הסיכום שנשלח לבעל העסק.</p>
+    </header>
+
+    <div class="call__tabs" role="tablist" aria-label="סוג העסק בשיחה לדוגמה" data-js-only>
+      <button class="call__tab" type="button" role="tab" id="call-tab-0" aria-selected="true" aria-controls="call-panel" data-index="0">מספרה</button>
+      <button class="call__tab" type="button" role="tab" id="call-tab-1" aria-selected="false" aria-controls="call-panel" data-index="1" tabindex="-1">מרפאת שיניים</button>
+      <button class="call__tab" type="button" role="tab" id="call-tab-2" aria-selected="false" aria-controls="call-panel" data-index="2" tabindex="-1">פיצרייה</button>
+      <button class="call__tab" type="button" role="tab" id="call-tab-3" aria-selected="false" aria-controls="call-panel" data-index="3" tabindex="-1">חנות אופניים</button>
+      <span class="call__tab-ink" aria-hidden="true"></span>
+    </div>
+
+    <div class="call__stage" id="call-panel" role="tabpanel" aria-labelledby="call-tab-0">
+      <div class="call__phone-col">
+        <div class="call__phone" data-speaker="">
+          <div class="call__screen">
+            <div class="call__status" aria-hidden="true">
+              <span class="call__clock ltr">02:14</span>
+              <span class="call__island"></span>
+              <span class="call__signal"><i></i><i></i><i></i><i></i></span>
+            </div>
+
+            <div class="call__header">
+              <span class="call__avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#call-i-barber"/></svg></span>
+              <div class="call__who">
+                <p class="call__name">מספרת השכונה</p>
+                <p class="call__state"><span class="call__live" aria-hidden="true"></span><span class="call__state-text">שיחה נכנסת, נענתה ע״י MKAI</span></p>
+              </div>
+              <span class="call__timer ltr" aria-hidden="true">01:12</span>
+            </div>
+
+            <div class="call__wave" aria-hidden="true">
+              <i style="--h:.18"></i><i style="--h:.3"></i><i style="--h:.5"></i><i style="--h:.36"></i><i style="--h:.62"></i><i style="--h:.85"></i><i style="--h:.55"></i><i style="--h:.4"></i><i style="--h:.7"></i><i style="--h:1"></i><i style="--h:.78"></i><i style="--h:.5"></i><i style="--h:.32"></i><i style="--h:.6"></i><i style="--h:.88"></i><i style="--h:.66"></i><i style="--h:.42"></i><i style="--h:.28"></i><i style="--h:.5"></i><i style="--h:.74"></i><i style="--h:.92"></i><i style="--h:.6"></i><i style="--h:.38"></i><i style="--h:.24"></i><i style="--h:.44"></i><i style="--h:.3"></i><i style="--h:.2"></i><i style="--h:.14"></i>
+            </div>
+
+            <ol class="call__log" aria-label="תמליל השיחה">
+              <li class="call__bubble call__bubble--ai"><span class="call__by">MKAI</span><p>מספרת השכונה, ערב טוב. כאן המענה של המספרה, איך אפשר לעזור?</p></li>
+              <li class="call__bubble call__bubble--caller"><span class="call__by">לקוח</span><p>היי, רציתי לקבוע תור לתספורת. יש משהו מחר?</p></li>
+              <li class="call__bubble call__bubble--ai"><span class="call__by">MKAI</span><p>בשמחה. מחר יש מקום בעשר וחצי בבוקר או בארבע אחר הצהריים. מה נוח לך?</p></li>
+              <li class="call__bubble call__bubble--caller"><span class="call__by">לקוח</span><p>ארבע מעולה. תספורת וגם סידור זקן.</p></li>
+              <li class="call__bubble call__bubble--ai"><span class="call__by">MKAI</span><p>רשמתי: מחר בארבע, תספורת וזקן. על איזה שם לרשום?</p></li>
+              <li class="call__bubble call__bubble--caller"><span class="call__by">לקוח</span><p>יוסי. ותגיד, אתם פתוחים גם ביום שישי?</p></li>
+              <li class="call__bubble call__bubble--ai"><span class="call__by">MKAI</span><p>כן, בשישי פתוח עד שעתיים לפני כניסת שבת. נתראה מחר בארבע, יוסי.</p></li>
+              <li class="call__bubble call__bubble--caller"><span class="call__by">לקוח</span><p>סגור, תודה רבה!</p></li>
+            </ol>
+
+            <div class="call__dock" aria-hidden="true">
+              <span class="call__dock-btn"><svg viewBox="0 0 24 24"><path d="M9 5.5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+              <span class="call__dock-btn"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.2"/><circle cx="12" cy="6" r="1.2"/><circle cx="18" cy="6" r="1.2"/><circle cx="6" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18" cy="12" r="1.2"/><circle cx="6" cy="18" r="1.2"/><circle cx="12" cy="18" r="1.2"/><circle cx="18" cy="18" r="1.2"/></svg></span>
+              <span class="call__dock-btn"><svg viewBox="0 0 24 24"><use href="#call-i-sound"/></svg></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="call__controls" data-js-only>
+          <button class="btn btn--ghost call__ctrl call__replay" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#call-i-play"/></svg>
+            <span class="call__replay-label">נגנו שוב</span>
+          </button>
+          <button class="btn btn--ghost call__ctrl call__voice" type="button" aria-pressed="false" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#call-i-sound"/></svg>
+            <span class="call__voice-label">השמיעו בקול</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="call__link" aria-hidden="true"><span class="call__link-dot"></span></div>
+
+      <div class="call__summary-col">
+        <div class="call__ghost" aria-hidden="true">
+          <span class="call__ghost-icon"><svg viewBox="0 0 24 24"><use href="#call-i-doc"/></svg></span>
+          <p>הסיכום נכתב תוך כדי השיחה ונשלח לבעל העסק ברגע שהיא נגמרת.</p>
+          <span class="call__ghost-line"></span><span class="call__ghost-line"></span><span class="call__ghost-line call__ghost-line--short"></span>
+        </div>
+
+        <article class="call__summary" aria-labelledby="call-summary-title">
+          <header class="call__summary-head">
+            <span class="call__summary-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#call-i-doc"/></svg></span>
+            <div>
+              <h3 id="call-summary-title" class="call__summary-title">סיכום שיחה</h3>
+              <p class="call__summary-meta"><span class="call__summary-biz">מספרת השכונה</span> · <span class="ltr call__summary-time">02:14</span> · משך <span class="ltr call__summary-dur">01:12</span></p>
+            </div>
+          </header>
+          <ul class="call__points">
+            <li><span class="call__k">מי התקשר</span><span class="call__v">יוסי, לקוח חדש</span></li>
+            <li><span class="call__k">מה ביקש</span><span class="call__v">תספורת וסידור זקן</span></li>
+            <li><span class="call__k">מה נקבע</span><span class="call__v">תור למחר ב־16:00, נרשם ביומן</span></li>
+            <li><span class="call__k">הצעד הבא</span><span class="call__v">אין צורך לחזור אליו</span></li>
+          </ul>
+          <p class="call__sent"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#call-i-check"/></svg>נשלח לבעל העסק</p>
+        </article>
+        <p class="call__note">שיחות לדוגמה עם עסקים ושמות בדויים.</p>
+      </div>
+    </div>
+    <p class="visually-hidden call__announce" aria-live="polite"></p>
+  </div>
+</section>

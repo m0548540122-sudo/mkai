@@ -1,39 +1,51 @@
-/* Design tokens — change the brand here only */
+/* MKAI design tokens — change brand look here only */
 :root {
-  --bg: #07070d;
-  --bg-2: #0d0d18;
-  --surface: rgba(255, 255, 255, 0.045);
-  --surface-2: rgba(255, 255, 255, 0.08);
-  --border: rgba(255, 255, 255, 0.10);
-  --text: #f4f3fb;
-  --text-2: #b7b5cc;
-  --text-3: #7d7b95;
+  /* colour */
+  --ink: #070A14;        /* page background (tinted, never #000) */
+  --night: #0C1124;      /* surface */
+  --deep: #131A36;       /* raised surface */
+  --deep-2: #1A2246;
+  --aurora: #5CF2B5;     /* signal / voice */
+  --violet: #8F7CFF;
+  --ice: #7FD8FF;
+  --amber: #FFB547;      /* CTA + human warmth only */
+  --amber-ink: #1A1206;  /* text on amber */
+  --text: #EEF1FF;
+  --muted: #AEB6DC;
+  --faint: #7D86B3;      /* large text / decorative only */
+  --line: rgba(174, 182, 220, 0.14);
+  --line-strong: rgba(174, 182, 220, 0.28);
 
-  --violet: #8b5cf6;
-  --cyan: #22d3ee;
-  --sunset: #fb923c;
-  --pink: #f472b6;
-  --grad: linear-gradient(120deg, var(--violet), var(--cyan) 50%, var(--sunset));
-  --grad-soft: linear-gradient(120deg, rgba(139,92,246,.25), rgba(34,211,238,.18) 50%, rgba(251,146,60,.22));
+  /* type */
+  --font-display: "Rubik", "Heebo", "Noto Sans Hebrew", system-ui, sans-serif;
+  --font-body: "Heebo", "Rubik", "Noto Sans Hebrew", system-ui, sans-serif;
+  --fs-body: clamp(1.0625rem, 0.98rem + 0.3vw, 1.1875rem);
+  --fs-small: 0.9375rem;
+  --fs-h3: clamp(1.25rem, 1.05rem + 0.8vw, 1.625rem);
+  --fs-h2: clamp(2rem, 1.3rem + 3vw, 3.75rem);
+  --fs-h1: clamp(2.6rem, 1.4rem + 5.6vw, 6rem);
+  --lh-tight: 1.05;
+  --lh-head: 1.15;
+  --lh-body: 1.65;
+  --measure: 64ch;
 
-  --font-head: "Rubik", "Heebo", system-ui, sans-serif;
-  --font-body: "Heebo", system-ui, sans-serif;
+  /* space (8pt) */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4rem; --s9: 6rem; --s10: 8rem;
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3rem);
+  --maxw: 1240px;
+  --section-pad: clamp(5rem, 3rem + 8vw, 10rem);
 
-  --fs-hero: clamp(2.6rem, 6.4vw, 5.6rem);
-  --fs-h2: clamp(2rem, 4vw, 3.2rem);
-  --fs-h3: 1.3rem;
-  --fs-body: 1.06rem;
-  --fs-small: .9rem;
+  /* shape & depth */
+  --r-sm: 10px; --r-md: 18px; --r-lg: 28px; --r-pill: 999px;
+  --shadow-1: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --shadow-2: 0 24px 60px -24px rgba(0, 0, 0, 0.75);
 
-  --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px; --s7: 112px;
-  --radius: 22px;
-  --radius-sm: 12px;
-  --max: 1200px;
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);   /* expo.out */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-1: 160ms; --dur-2: 320ms; --dur-3: 700ms;
 
-  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
-  --ease-out: cubic-bezier(.16, 1, .3, 1);
-  --shadow-glow: 0 0 0 1px var(--border), 0 20px 60px -20px rgba(139, 92, 246, .45);
+  --focus: 0 0 0 2px var(--ink), 0 0 0 4px var(--amber);
+  color-scheme: dark;
 }
-
-/* Brand is dark-only by design */
-:root{color-scheme:dark}

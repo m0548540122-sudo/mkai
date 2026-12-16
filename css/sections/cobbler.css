@@ -1,0 +1,102 @@
+/* #cobbler: "this site is the example" + X-ray toggle (html.xray). */
+.cobbler {
+  background: var(--night);
+  border-block: 1px solid var(--line);
+  padding-block: clamp(4rem, 2.5rem + 5vw, 7rem);
+}
+.cobbler__inner {
+  display: grid;
+  gap: var(--s7);
+  align-items: center;
+}
+.cobbler__copy { display: grid; gap: var(--s5); justify-items: start; }
+.cobbler__hint { min-block-size: 1.5em; color: var(--muted); font-size: var(--fs-small); }
+html:not(.js) .cobbler__toggle { display: none; }
+.cobbler__toggle[aria-pressed="true"] {
+  border-color: var(--aurora);
+  color: var(--aurora);
+}
+
+.cobbler__map {
+  display: grid;
+  gap: 6px;
+  inline-size: min(100%, 360px);
+  justify-self: center;
+  padding: var(--s4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.cobbler__map li {
+  display: flex;
+  align-items: center;
+  block-size: calc(var(--h) * 14px);
+  padding-inline: var(--s3);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  transition: border-color var(--dur-2) ease, color var(--dur-2) ease, background-color var(--dur-2) ease;
+}
+.cobbler__map li.is-here {
+  border-color: var(--aurora);
+  color: var(--aurora);
+  background: color-mix(in srgb, var(--aurora) 8%, transparent);
+}
+html.xray .cobbler__map li { border-color: color-mix(in srgb, var(--aurora) 55%, transparent); color: var(--text); }
+
+@media (min-width: 900px) {
+  .cobbler__inner { grid-template-columns: 1.4fr 1fr; gap: var(--s9); }
+}
+
+/* ---------- X-ray mode (page-wide by design) ---------- */
+html.xray main > section,
+html.xray .nav,
+html.xray .footer {
+  outline: 1px solid color-mix(in srgb, var(--aurora) 70%, transparent);
+  outline-offset: -1px;
+}
+html.xray .wrap {
+  outline: 1px dashed color-mix(in srgb, var(--ice) 50%, transparent);
+  outline-offset: -1px;
+}
+html.xray .xray-box {
+  outline: 1px dotted color-mix(in srgb, var(--violet) 75%, transparent);
+  outline-offset: -1px;
+}
+.xray-rel { position: relative; }
+.xray-label {
+  position: absolute;
+  inset-block-start: var(--s2);
+  inset-inline-end: var(--s2);
+  z-index: 70;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--aurora);
+  color: var(--ink);
+  font: 500 12px/1.3 var(--font-body);
+  direction: ltr;
+  pointer-events: none;
+}
+.xray-cols {
+  position: fixed;
+  inset-block: 0;
+  inset-inline: 0;
+  z-index: 85;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  max-inline-size: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  pointer-events: none;
+}
+.xray-cols span {
+  background: color-mix(in srgb, var(--aurora) 4%, transparent);
+  border-inline: 1px solid color-mix(in srgb, var(--aurora) 16%, transparent);
+}
+.xray-cols span:nth-child(n + 5) { display: none; }
+@media (min-width: 900px) {
+  .xray-cols { grid-template-columns: repeat(12, 1fr); gap: 24px; }
+  .xray-cols span:nth-child(n + 5) { display: block; }
+}

@@ -1,0 +1,59 @@
+<section id="calc" data-module="calculator" class="calc section" aria-labelledby="calc-title">
+  <div class="wrap">
+    <header class="section__head calc__head">
+      <h2 id="calc-title" class="h2">כמה עולות לכם השיחות שלא נענות?</h2>
+      <p class="lead">הכניסו את המספרים שלכם. החישוב נעשה רק בדפדפן שלכם.</p>
+    </header>
+
+    <div class="calc__panel">
+      <form class="calc__form" id="calc-form" action="#calc" novalidate>
+        <div class="calc__field" style="--p: 0.125">
+          <div class="calc__row">
+            <label class="calc__label" id="calc-calls-label" for="calc-calls">שיחות שלא נענות ביום</label>
+            <input class="calc__num" type="number" id="calc-calls-num" name="calls-num" dir="ltr" inputmode="numeric" min="0" max="40" step="1" value="5" aria-labelledby="calc-calls-label">
+          </div>
+          <input class="calc__range" type="range" id="calc-calls" name="calls" min="0" max="40" step="1" value="5" data-key="calls" aria-valuetext="5 שיחות ביום">
+          <div class="calc__scale" aria-hidden="true"><bdi dir="ltr">0</bdi><bdi dir="ltr">40</bdi></div>
+        </div>
+
+        <div class="calc__field" style="--p: 0.3">
+          <div class="calc__row">
+            <label class="calc__label" id="calc-pct-label" for="calc-pct">כמה מהן היו הופכות ללקוחות (%)</label>
+            <input class="calc__num" type="number" id="calc-pct-num" name="pct-num" dir="ltr" inputmode="numeric" min="0" max="100" step="1" value="30" aria-labelledby="calc-pct-label">
+          </div>
+          <input class="calc__range" type="range" id="calc-pct" name="pct" min="0" max="100" step="1" value="30" data-key="pct" aria-valuetext="30 אחוז">
+          <div class="calc__scale" aria-hidden="true"><bdi dir="ltr">0%</bdi><bdi dir="ltr">100%</bdi></div>
+        </div>
+
+        <div class="calc__field" style="--p: 0.05">
+          <div class="calc__row">
+            <label class="calc__label" id="calc-value-label" for="calc-value">שווי ממוצע של לקוח (₪)</label>
+            <input class="calc__num" type="number" id="calc-value-num" name="value-num" dir="ltr" inputmode="numeric" min="0" max="5000" step="10" value="250" aria-labelledby="calc-value-label">
+          </div>
+          <input class="calc__range" type="range" id="calc-value" name="value" min="0" max="5000" step="10" value="250" data-key="value" aria-valuetext="250 שקלים">
+          <div class="calc__scale" aria-hidden="true"><bdi dir="ltr">₪0</bdi><bdi dir="ltr">₪5,000</bdi></div>
+        </div>
+
+        <p class="calc__formula">
+          איך מחשבים: שיחות ביום × <bdi dir="ltr">30</bdi> ימים × אחוז שהיו הופכים ללקוחות × שווי לקוח.
+          <span class="calc__nojs">עם הערכים ההתחלתיים: <bdi dir="ltr">5 × 30 × 30% × ₪250 = ₪11,250</bdi> בחודש.</span>
+        </p>
+      </form>
+
+      <div class="calc__result" style="--intensity: 0.76">
+        <div class="calc__glow" aria-hidden="true"></div>
+        <p class="calc__kicker" id="calc-out-label">הכנסה שהולכת לאיבוד בכל חודש</p>
+        <output class="calc__out" id="calc-out" for="calc-calls calc-pct calc-value calc-calls-num calc-pct-num calc-value-num" aria-live="polite" aria-labelledby="calc-out-label">
+          <bdi class="calc__big" dir="ltr" aria-hidden="true"><span class="calc__cur">₪</span><span class="calc__monthly">11,250</span></bdi>
+          <span class="visually-hidden calc__sr">11,250 ₪ בחודש, 135,000 ₪ בשנה</span>
+        </output>
+        <p class="calc__year" aria-hidden="true">בשנה: <bdi dir="ltr" class="calc__yearly">₪135,000</bdi></p>
+        <p class="calc__punch">זה הכסף שהולך היום למתחרה. מוקדן AI עונה גם לשיחות האלה.</p>
+        <div class="calc__cta">
+          <a class="btn btn--amber" href="tel:+972772223836">חייגו לדמו <bdi dir="ltr">077-222-3836</bdi></a>
+        </div>
+        <p class="calc__note">המחשה בלבד, לפי הנתונים שהזנתם.</p>
+      </div>
+    </div>
+  </div>
+</section>
