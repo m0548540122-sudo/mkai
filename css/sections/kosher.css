@@ -66,18 +66,13 @@
   gap: var(--s6);
 }
 .kosher__photo {
-  /* optional image slot: if img/kosher-phone.webp is missing nothing is drawn */
-  position: absolute;
-  inset-block-start: -14%;
-  inset-inline-end: -22%;
-  inline-size: 72%;
-  aspect-ratio: 4 / 5;
+  /* framed editorial photo (desktop/tablet); hidden on small screens */
+  grid-area: photo;
+  inline-size: 100%;
+  aspect-ratio: 16 / 10;
   border-radius: var(--r-lg);
-  background: url("../../img/kosher-phone.webp") center / cover no-repeat;
-  opacity: 0.8;
-  -webkit-mask: radial-gradient(closest-side, #000 62%, transparent);
-  mask: radial-gradient(closest-side, #000 62%, transparent);
-  z-index: -1;
+  background: url("../../img/kosher-phone.webp") center 38% / cover no-repeat, var(--night);
+  box-shadow: inset 0 0 0 1px var(--line-strong), var(--shadow-2);
   pointer-events: none;
 }
 
@@ -297,8 +292,15 @@
 
 /* ---------- layout ---------- */
 @media (min-width: 720px) {
-  .kosher__console { grid-template-columns: 318px minmax(0, 330px); align-items: center; justify-content: center; }
-  .kosher__device { inline-size: 318px; }
+  .kosher__console {
+    grid-template-columns: 318px minmax(0, 330px);
+    grid-template-areas: "device photo" "device menu";
+    align-items: center;
+    justify-content: center;
+    gap: var(--s5) var(--s6);
+  }
+  .kosher__device { grid-area: device; inline-size: 318px; }
+  .kosher__menu { grid-area: menu; }
 }
 @media (min-width: 1080px) {
   .kosher__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s7); }

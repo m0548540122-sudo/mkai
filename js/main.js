@@ -8,7 +8,10 @@ const reduced = mq("(prefers-reduced-motion: reduce)").matches;
 const finePointer = mq("(pointer: fine)").matches;
 const coarsePointer = mq("(pointer: coarse)").matches;
 const nav = navigator;
-let lite = Boolean(
+// Test override: ?full=1 forces full motion (lite=false, no frame-probe downgrade).
+let forceFull = false;
+try { forceFull = new URLSearchParams(location.search).get("full") === "1"; } catch (_) { /* ignore */ }
+let lite = !forceFull && Boolean(
   (nav.deviceMemory && nav.deviceMemory <= 4) ||
   (nav.hardwareConcurrency && nav.hardwareConcurrency <= 4)
 );
@@ -78,7 +81,7 @@ window.MKAI = ctx;
 
 // Frame-time probe: if the device struggles (median frame > 24ms over 2s), switch to lite.
 function probeFrames() {
-  if (lite || reduced) return;
+  if (lite || reduced || forceFull) return;
   const times = [];
   let last = 0;
   let start = 0;

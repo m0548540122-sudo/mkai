@@ -32,7 +32,7 @@ html:not(.js) .cobbler__toggle { display: none; }
 .cobbler__map li {
   display: flex;
   align-items: center;
-  block-size: calc(var(--h) * 14px);
+  block-size: max(calc(var(--h) * 14px), 1.9em);
   padding-inline: var(--s3);
   border: 1px solid var(--line);
   border-radius: 6px;
