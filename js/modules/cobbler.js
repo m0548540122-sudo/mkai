@@ -53,8 +53,8 @@ export function init(section) {
     const next = btn.getAttribute("aria-pressed") !== "true";
     if (next) on(); else off();
     btn.setAttribute("aria-pressed", String(next));
-    if (text) text.textContent = next ? "הסתר שלד" : "הצג שלד";
-    if (hint) hint.textContent = next ? "כל קו הוא חלק מהמבנה: אזורים, רשתות ועמודות. גללו למעלה ותראו." : "";
+    if (text) text.textContent = next ? "חזרה לאתר הרגיל" : "הציצו מאחורי הקלעים";
+    if (hint) hint.textContent = next ? "עכשיו רואים את השלד: כל מסגרת היא חלק נפרד שאפשר להחליף או לשדרג בלי לפרק את השאר. ככה נבנה גם האתר שלכם." : "";
   };
   btn.addEventListener("click", onClick);
   return () => { btn.removeEventListener("click", onClick); off(); };

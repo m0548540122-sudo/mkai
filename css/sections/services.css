@@ -323,8 +323,8 @@
   color: var(--text);
 }
 
-/* ---------- consult ---------- */
-.services .svc--consult .svc__link--end { align-self: flex-start; }
+/* ---------- link as button (chat opener) ---------- */
+.services button.svc__link { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-align: start; }
 
 /* ---------- tablet: 2 columns ---------- */
 @media (min-width: 480px) {
@@ -336,40 +336,29 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "phone  phone"
-      "web    bots"
-      "yemot  yemot"
-      "auto   video"
-      "agents agents"
-      "games  consult";
+      "bots   bots"
+      "web    video"
+      "games  games"
+      "agents agents";
   }
   .services .svc--phone { grid-area: phone; }
-  .services .svc--yemot { grid-area: yemot; }
-  .services .svc--web { grid-area: web; }
   .services .svc--bots { grid-area: bots; }
-  .services .svc--agents { grid-area: agents; }
-  .services .svc--automation { grid-area: auto; }
+  .services .svc--web { grid-area: web; }
   .services .svc--video { grid-area: video; }
   .services .svc--games { grid-area: games; }
-  .services .svc--consult { grid-area: consult; }
+  .services .svc--agents { grid-area: agents; }
 
-  .services .svc--yemot,
-  .services .svc--agents {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-  }
   /* wide row tiles: photo on the inline-end side, text on a solid scrim */
-  .services .svc--yemot.has-media,
-  .services .svc--agents.has-media { padding-block-start: clamp(1.5rem, 1.1rem + 1vw, 2.25rem); }
-  .services .svc--yemot.has-media .svc__media,
-  .services .svc--agents.has-media .svc__media { inset: 0; inset-inline-start: 38%; block-size: auto; }
-  .services .svc--yemot.has-media .svc__media::after,
-  .services .svc--agents.has-media .svc__media::after {
+  .services .svc--wide.has-media,
+  .services .svc--games.has-media { padding-block-start: clamp(1.5rem, 1.1rem + 1vw, 2.25rem); }
+  .services .svc--wide.has-media .svc__media,
+  .services .svc--games.has-media .svc__media { inset: 0; inset-inline-start: 40%; block-size: auto; }
+  .services .svc--wide.has-media .svc__media::after,
+  .services .svc--games.has-media .svc__media::after {
     background: linear-gradient(to left, var(--night) 0%, color-mix(in oklab, var(--night) 55%, transparent) 28%, transparent 62%);
   }
-  .services .svc--yemot.has-media .svc__keypad { display: none; }
-  .services .svc--yemot.has-media .svc__body,
-  .services .svc--agents.has-media .svc__body { max-inline-size: 58%; }
+  .services .svc--wide.has-media .svc__body,
+  .services .svc--games.has-media .svc__body { max-inline-size: 58%; }
 }
 
 /* ---------- desktop: 4-column editorial bento ---------- */
@@ -378,32 +367,21 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-auto-rows: minmax(15.5rem, auto);
     grid-template-areas:
-      "phone  phone  web     bots"
-      "phone  phone  yemot   yemot"
-      "agents agents auto    video"
-      "games  consult consult consult";
+      "phone  phone  bots   bots"
+      "phone  phone  web    video"
+      "games  agents agents agents";
     gap: var(--s4);
   }
   .services .svc--featured { padding: clamp(2rem, 1rem + 1.5vw, 3rem); }
-  .services .svc--consult {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
+  /* games returns to a normal tile with a top photo band */
+  .services .svc--games.has-media { padding-block-start: calc(var(--band) + var(--s2)); }
+  .services .svc--games.has-media .svc__media { inset: 0; inset-block-end: auto; block-size: calc(var(--band) + 4rem); }
+  .services .svc--games.has-media .svc__media::after {
+    background: linear-gradient(to bottom, transparent 0%, transparent 38%, color-mix(in oklab, var(--night) 72%, transparent) 70%, var(--night) 100%);
   }
-  .services .svc--consult .svc__link--end { align-self: flex-end; }
-  .services .svc--consult.has-media { padding-block-start: clamp(2rem, 1rem + 1.5vw, 3rem); }
-  .services .svc--consult.has-media .svc__media { inset: 0; inset-inline-start: 45%; block-size: auto; }
-  .services .svc--consult.has-media .svc__media::after {
-    background:
-      linear-gradient(to top, var(--night) 0%, transparent 45%),
-      linear-gradient(to left, var(--night) 0%, transparent 55%);
-  }
-  .services .svc--consult .svc__body { max-inline-size: 55%; }
-  .services .svc--consult .svc__link--end {
-    padding-inline: var(--s4);
-    border-radius: var(--r-pill);
-    background: color-mix(in oklab, var(--night) 82%, transparent);
-  }
+  .services .svc--games.has-media .svc__body { max-inline-size: none; }
+  .services .svc--agents.has-media .svc__media { inset-inline-start: 45%; }
+  .services .svc--agents .svc__body { max-inline-size: 55%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>MKAI | מוקדן AI שעונה לכל שיחה, גם בטלפון כשר</title>
+  <title>MKAI | סוכן AI שעונה ללקוחות בטלפון ובצ'אט, 24/7</title>
   <meta name="claude:search" content="Preview of a Hebrew right-to-left business landing page for an AI phone receptionist. Dark night theme with a living aurora voice orb, a scroll story about a missed night call, an interactive call simulator, a classic phone keypad with tones, a services bento and a missed-call cost calculator.">
-  <meta name="description" content="מוקדן AI שעונה לטלפון של העסק שלכם בעברית טבעית, 24/7, גם למתקשרים מטלפון כשר. ועוד: קווי AI בימות המשיח, אתרים, בוטים ואוטומציות לעסקים קטנים.">
+  <meta name="description" content="סוכן AI שעונה ללקוחות של העסק בטלפון ובצ'אט, בעברית טבעית, 24/7. בודק מה פנוי ביומן, קובע תורים ושולח אישור. גם בטלפון כשר. ועוד: אתרים, תוכן ומשחקים לעסקים.">
   <link rel="canonical" href="https://m0548540122-sudo.github.io/mkai/">
   <meta name="robots" content="index, follow, max-snippet:-1">
   <meta name="theme-color" content="#070A14">
@@ -13,8 +13,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="MKAI">
-  <meta property="og:title" content="MKAI | מוקדן AI שעונה לכל שיחה, גם בטלפון כשר">
-  <meta property="og:description" content="מוקדן AI שעונה לטלפון של העסק בעברית טבעית, 24/7. בשיחה רגילה מכל טלפון, גם כשר.">
+  <meta property="og:title" content="MKAI | סוכן AI שעונה ללקוחות בטלפון ובצ'אט, 24/7">
+  <meta property="og:description" content="סוכן AI שעונה ללקוחות בטלפון ובצ'אט, בעברית טבעית, 24/7, וקובע תורים ביומן. גם בטלפון כשר.">
   <meta property="og:url" content="https://m0548540122-sudo.github.io/mkai/">
   <meta property="og:image" content="https://m0548540122-sudo.github.io/mkai/img/hero.webp">
   <meta property="og:image:width" content="1344">
@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="css/sections/nav.css">
   <link rel="stylesheet" href="css/sections/hero.css">
   <link rel="stylesheet" href="css/sections/story.css">
+  <link rel="stylesheet" href="css/sections/agent.css">
   <link rel="stylesheet" href="css/sections/call.css">
   <link rel="stylesheet" href="css/sections/kosher.css">
   <link rel="stylesheet" href="css/sections/services.css">
@@ -44,6 +45,7 @@
   <link rel="stylesheet" href="css/sections/faq.css">
   <link rel="stylesheet" href="css/sections/contact.css">
   <link rel="stylesheet" href="css/sections/footer.css">
+  <link rel="stylesheet" href="css/sections/chat.css">
 
   <script type="application/ld+json">
 {
@@ -62,7 +64,7 @@
    "knowsLanguage": "he",
    "priceRange": "לפי הצעת מחיר",
    "contactPoint": [
-    {"@type": "ContactPoint", "telephone": "+972772223836", "contactType": "customer support", "name": "קו דמו של מוקדן AI", "availableLanguage": "he"}
+    {"@type": "ContactPoint", "telephone": "+972772223836", "contactType": "customer support", "name": "הסוכן של MKAI", "availableLanguage": "he"}
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -93,10 +95,13 @@
    "@id": "https://m0548540122-sudo.github.io/mkai/#faq",
    "mainEntity": [
     {"@type": "Question", "name": "זה עובד גם ללקוחות עם טלפון כשר?", "acceptedAnswer": {"@type": "Answer", "text": "כן. המוקדן עונה בשיחת טלפון רגילה. המתקשר לא צריך אינטרנט, אפליקציה או סמארטפון."}},
-    {"@type": "Question", "name": "המוקדן באמת מדבר עברית טבעית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לקו הדמו 077-222-3836 ותשמעו בעצמכם."}},
+    {"@type": "Question", "name": "המוקדן באמת מדבר עברית טבעית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לסוכן שלנו 077-222-3836 ותשמעו בעצמכם."}},
     {"@type": "Question", "name": "מה קורה כשהמוקדן לא יודע לענות?", "acceptedAnswer": {"@type": "Answer", "text": "הוא מעביר את השיחה אליכם, או רושם את הפרטים ומבטיח שתחזרו. אתם מחליטים מה מתאים לעסק."}},
+    {"@type": "Question", "name": "הוא יכול לקבוע תורים ביומן שלי?", "acceptedAnswer": {"@type": "Answer", "text": "כן. מחברים אותו ליומן או למערכת שאתם כבר עובדים איתה. הוא בודק מה באמת פנוי, קובע, רושם ביומן ושולח ללקוח אישור במייל או ב־SMS."}},
+    {"@type": "Question", "name": "יש גם צ'אט לאתר?", "acceptedAnswer": {"@type": "Answer", "text": "כן. אותו סוכן עונה גם בכתב: באתר שכבר יש לכם, בוואטסאפ, או באתר חדש שנבנה לכם."}},
+    {"@type": "Question", "name": "אפשר לנסות לפני שמתחייבים?", "acceptedAnswer": {"@type": "Answer", "text": "כן. אפשר לקבל תקופת ניסיון, לראות איך הסוכן עונה ללקוחות אמיתיים, ורק אז להחליט."}},
     {"@type": "Question", "name": "כמה זמן לוקח להקים?", "acceptedAnswer": {"@type": "Answer", "text": "מערכת בסיסית עולה לאוויר תוך ימים בודדים. פרויקטים גדולים יותר לוקחים לפי ההיקף."}},
-    {"@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": {"@type": "Answer", "text": "כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. משאירים פרטים ומקבלים הצעה ברורה, בלי אותיות קטנות."}},
+    {"@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": {"@type": "Answer", "text": "כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. מחייגים לסוכן, קובעים שיחת ייעוץ חינם, ומקבלים הצעה ברורה, בלי אותיות קטנות."}},
     {"@type": "Question", "name": "אני לא טכני בכלל. זה מתאים לי?", "acceptedAnswer": {"@type": "Answer", "text": "בדיוק בשבילכם. את הבנייה, החיבורים והתחזוקה אנחנו עושים. אתם רק נהנים מהתוצאה."}}
    ]
   }
@@ -117,6 +122,7 @@
       </a>
       <nav class="nav__menu" id="nav-menu" aria-label="ניווט ראשי">
         <ul class="nav__links">
+          <li><a class="nav__link" href="#agent">מה הסוכן עושה</a></li>
           <li><a class="nav__link" href="#call">שיחה לדוגמה</a></li>
           <li><a class="nav__link" href="#kosher">טלפון כשר</a></li>
           <li><a class="nav__link" href="#services">שירותים</a></li>
@@ -125,7 +131,7 @@
       </nav>
       <a class="btn btn--amber btn--sm nav__cta" href="tel:+972772223836">
         <svg class="btn__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>חייגו לדמו</span>
+        <span>חייגו לסוכן</span>
       </a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="פתיחת תפריט">
         <span class="nav__toggle-line" aria-hidden="true"></span>
@@ -137,6 +143,7 @@
   <main id="main" tabindex="-1">
 <!-- @include sections/hero.html -->
 <!-- @include sections/story.html -->
+<!-- @include sections/agent.html -->
 <!-- @include sections/call.html -->
 <!-- @include sections/kosher.html -->
 <!-- @include sections/services.html -->
@@ -156,16 +163,38 @@
           </svg>
           <span>MKAI</span>
         </a>
-        <p class="footer__tag">מוקדן AI ושירותי בינה מלאכותית לעסקים קטנים. עונה לכל שיחה, גם בטלפון כשר.</p>
+        <p class="footer__tag">סוכני AI לעסקים: עונים בטלפון ובצ'אט, קובעים תורים ביומן, 24/7. גם בטלפון כשר.</p>
       </div>
       <ul class="footer__links">
-        <li><a href="tel:+972772223836">קו הדמו <bdi dir="ltr">077-222-3836</bdi></a></li>
+        <li><a href="tel:+972772223836">הסוכן שלנו <bdi dir="ltr">077-222-3836</bdi></a></li>
         <li><a href="accessibility.html">הצהרת נגישות</a></li>
         <li><a href="privacy.html">מדיניות פרטיות</a></li>
       </ul>
       <p class="footer__copy">© 2026 MKAI</p>
     </div>
   </footer>
+
+  <div class="chat" id="chat">
+    <button class="chat__fab" type="button" aria-expanded="false" aria-controls="chat-panel">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M8.5 10.75h.01M12 10.75h.01M15.5 10.75h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span class="chat__fab-text">צ'אט עם הסוכן</span>
+    </button>
+    <section class="chat__panel" id="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+      <header class="chat__head">
+        <span class="chat__avatar" aria-hidden="true"><svg viewBox="0 0 40 24" width="28" height="18"><path d="M2 12h5l3-7 5 14 5-17 5 17 4-10 3 3h6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="chat__who"><h2 id="chat-title" class="chat__title">הסוכן של MKAI</h2><p class="chat__status"><span class="chat__dot" aria-hidden="true"></span>עונה עכשיו</p></div>
+        <button class="chat__close" type="button" aria-label="סגירת הצ'אט"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </header>
+      <div class="chat__log" role="log" aria-live="polite"></div>
+      <div class="chat__quick"></div>
+      <form class="chat__form" autocomplete="off">
+        <label class="visually-hidden" for="chat-input">ההודעה שלכם</label>
+        <input class="chat__input" id="chat-input" type="text" maxlength="700" placeholder="כתבו לסוכן...">
+        <button class="chat__send" type="submit" aria-label="שליחה"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12 4 4l3 8-3 8z" fill="currentColor" transform="rotate(180 12 12)"/></svg></button>
+      </form>
+      <p class="chat__note">זה סוכן AI. אל תשתפו פרטים רגישים.</p>
+    </section>
+  </div>
 
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>

@@ -1,0 +1,8 @@
+name = "mkai-chat"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Secret (set once, never in this file):  wrangler secret put NVIDIA_API_KEY
+[vars]
+MODEL = "nvidia/nemotron-3-ultra-550b-a55b"
+ALLOWED_ORIGINS = "https://khny92162-a11y.github.io,https://m0548540122-sudo.github.io,http://localhost:8080,http://127.0.0.1:8080"

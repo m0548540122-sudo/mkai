@@ -138,7 +138,7 @@ export function init(section, ctx = {}) {
       scrollTrigger: {
         trigger: stage,
         start: 'top top',
-        end: '+=220%',
+        end: '+=170%',
         pin: stage,
         scrub: 0.7,
         anticipatePin: 1,

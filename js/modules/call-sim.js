@@ -136,6 +136,12 @@ export function init(section, ctx = {}) {
     if (animate) li.classList.add("is-in");
     return li;
   }
+  function fastTag() {
+    const s = document.createElement("span");
+    s.className = "call__fast";
+    s.textContent = "ענה מיד";
+    return s;
+  }
   function typing(who) {
     const li = document.createElement("li");
     li.className = `call__bubble call__bubble--${who} call__typing`;
@@ -256,7 +262,8 @@ export function init(section, ctx = {}) {
     announce.textContent = `מתחילה שיחה לדוגמה: ${c.name}`;
     ensureLoop();
 
-    if (!(await sleep(500, token))) return;
+    let prevWho = null;
+    if (!(await sleep(250, token))) return;
     for (const turn of c.turns) {
       if (turn.who === "system") {
         if (!(await sleep(500, token))) return;
@@ -265,13 +272,22 @@ export function init(section, ctx = {}) {
         continue;
       }
       const len = turn.text.length;
-      const dots = typing(turn.who);
-      log.append(dots);
-      trim();
-      setSpeaker(turn.who === "caller" ? "caller" : null);
-      const think = turn.who === "ai" ? 600 + Math.min(700, len * 7) : 500 + Math.min(600, len * 6);
-      if (!(await sleep(think, token))) return;
-      dots.replaceWith(bubble(turn, true));
+      if (turn.who === "ai") {
+        // the agent answers instantly, like a person who already knows the answer
+        if (!(await sleep(120, token))) return;
+        const b = bubble(turn, true);
+        if (prevWho === "caller") b.append(fastTag());
+        log.append(b);
+        trim();
+      } else {
+        const dots = typing(turn.who);
+        log.append(dots);
+        trim();
+        setSpeaker("caller");
+        if (!(await sleep(450 + Math.min(450, len * 5), token))) return;
+        dots.replaceWith(bubble(turn, true));
+      }
+      prevWho = turn.who;
       setSpeaker(turn.who);
       if (speakMode && voice) {
         await speak(turn, token);
@@ -279,9 +295,9 @@ export function init(section, ctx = {}) {
         setSpeaker(null);
         if (!(await sleep(260, token))) return;
       } else {
-        if (!(await sleep(Math.min(3400, 700 + len * 40), token))) return;
+        if (!(await sleep(Math.min(2400, 500 + len * 32), token))) return;
         setSpeaker(null);
-        if (!(await sleep(220, token))) return;
+        if (!(await sleep(120, token))) return;
       }
     }
 
@@ -290,9 +306,9 @@ export function init(section, ctx = {}) {
     setSpeaker(null);
     setStatus("ended");
     sumDur.textContent = fmt(seconds);
-    if (!(await sleep(450, token))) return;
+    if (!(await sleep(150, token))) return;
     section.classList.add("is-sending");
-    if (!(await sleep(650, token))) return;
+    if (!(await sleep(350, token))) return;
     section.classList.add("is-done");
     announce.textContent = `השיחה הסתיימה. סיכום שיחה נשלח לבעל העסק.`;
     if (speakMode) { speakMode = false; syncVoiceBtn(); }

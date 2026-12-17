@@ -92,7 +92,8 @@
 .call__phone {
   --edge-1: var(--aurora);
   position: relative;
-  inline-size: min(100%, 336px);
+  /* never taller than the screen: width follows the viewport height too */
+  inline-size: min(100%, 336px, max(250px, calc((100svh - 9rem) * 0.487)));
   aspect-ratio: 336 / 690;
   padding: 11px;
   border-radius: 54px;
@@ -443,15 +444,15 @@
 .call.is-done .call__points li:nth-child(4) { transition-delay: 420ms; }
 
 /* ---------- desktop ---------- */
-@media (min-width: 900px) {
+@media (min-width: 720px) {
   .call__stage {
-    grid-template-columns: auto minmax(64px, 120px) minmax(0, 420px);
+    grid-template-columns: auto minmax(36px, 120px) minmax(0, 420px);
     justify-content: center;
     align-items: center;
     gap: 0;
   }
   .call__phone-col { inline-size: auto; }
-  .call__phone { inline-size: 336px; }
+  .call__phone { inline-size: min(336px, 40vw, max(260px, calc((100svh - 9rem) * 0.487))); }
   .call__link {
     display: block;
     position: relative;
@@ -484,7 +485,7 @@
   100% { opacity: 0; inset-inline-start: calc(100% - 10px); }
 }
 
-@media (max-width: 899.98px) {
+@media (max-width: 719.98px) {
   .call.is-ready .call__summary { transform: translate(0, 24px); }
 }
 @media (max-width: 420px) {
@@ -502,3 +503,17 @@
   .call.is-ready .call__summary, .call.is-ready .call__points li { transform: none; }
   .call__tab-ink { transition: none; }
 }
+
+/* "answered instantly" tag on the agent's replies */
+.call__fast {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-block-start: 4px;
+  padding: 1px 8px;
+  border-radius: var(--r-pill);
+  font: 500 0.68rem/1.5 var(--font-body);
+  color: var(--ink);
+  background: var(--aurora);
+}
+.call__fast::before { content: "⚡"; font-size: 0.7rem; }

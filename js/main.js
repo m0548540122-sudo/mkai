@@ -301,3 +301,21 @@ document.addEventListener("visibilitychange", () => {
   if (!lenis) return;
   try { document.hidden ? lenis.stop() : lenis.start(); } catch (_) {}
 });
+
+// ---------- site chat (loaded on first use) ----------
+{
+  let chatApi = null;
+  const openChat = async () => {
+    if (!chatApi) {
+      try { chatApi = (await import("./modules/chat.js")).mount(config); } catch (_) { chatApi = null; }
+    }
+    if (chatApi) chatApi.open();
+  };
+  document.addEventListener("click", (e) => {
+    const t = e.target instanceof Element ? e.target.closest("[data-chat-open], .chat__fab") : null;
+    if (!t) return;
+    if (t.classList.contains("chat__fab") && chatApi) return; // the module handles its own button
+    e.preventDefault();
+    openChat();
+  });
+}

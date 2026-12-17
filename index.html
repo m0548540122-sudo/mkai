@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>MKAI | מוקדן AI שעונה לכל שיחה, גם בטלפון כשר</title>
+  <title>MKAI | סוכן AI שעונה ללקוחות בטלפון ובצ'אט, 24/7</title>
   <meta name="claude:search" content="Preview of a Hebrew right-to-left business landing page for an AI phone receptionist. Dark night theme with a living aurora voice orb, a scroll story about a missed night call, an interactive call simulator, a classic phone keypad with tones, a services bento and a missed-call cost calculator.">
-  <meta name="description" content="מוקדן AI שעונה לטלפון של העסק שלכם בעברית טבעית, 24/7, גם למתקשרים מטלפון כשר. ועוד: קווי AI בימות המשיח, אתרים, בוטים ואוטומציות לעסקים קטנים.">
+  <meta name="description" content="סוכן AI שעונה ללקוחות של העסק בטלפון ובצ'אט, בעברית טבעית, 24/7. בודק מה פנוי ביומן, קובע תורים ושולח אישור. גם בטלפון כשר. ועוד: אתרים, תוכן ומשחקים לעסקים.">
   <link rel="canonical" href="https://m0548540122-sudo.github.io/mkai/">
   <meta name="robots" content="index, follow, max-snippet:-1">
   <meta name="theme-color" content="#070A14">
@@ -13,8 +13,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="MKAI">
-  <meta property="og:title" content="MKAI | מוקדן AI שעונה לכל שיחה, גם בטלפון כשר">
-  <meta property="og:description" content="מוקדן AI שעונה לטלפון של העסק בעברית טבעית, 24/7. בשיחה רגילה מכל טלפון, גם כשר.">
+  <meta property="og:title" content="MKAI | סוכן AI שעונה ללקוחות בטלפון ובצ'אט, 24/7">
+  <meta property="og:description" content="סוכן AI שעונה ללקוחות בטלפון ובצ'אט, בעברית טבעית, 24/7, וקובע תורים ביומן. גם בטלפון כשר.">
   <meta property="og:url" content="https://m0548540122-sudo.github.io/mkai/">
   <meta property="og:image" content="https://m0548540122-sudo.github.io/mkai/img/hero.webp">
   <meta property="og:image:width" content="1344">
@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="css/sections/nav.css">
   <link rel="stylesheet" href="css/sections/hero.css">
   <link rel="stylesheet" href="css/sections/story.css">
+  <link rel="stylesheet" href="css/sections/agent.css">
   <link rel="stylesheet" href="css/sections/call.css">
   <link rel="stylesheet" href="css/sections/kosher.css">
   <link rel="stylesheet" href="css/sections/services.css">
@@ -44,6 +45,7 @@
   <link rel="stylesheet" href="css/sections/faq.css">
   <link rel="stylesheet" href="css/sections/contact.css">
   <link rel="stylesheet" href="css/sections/footer.css">
+  <link rel="stylesheet" href="css/sections/chat.css">
 
   <script type="application/ld+json">
 {
@@ -62,7 +64,7 @@
    "knowsLanguage": "he",
    "priceRange": "לפי הצעת מחיר",
    "contactPoint": [
-    {"@type": "ContactPoint", "telephone": "+972772223836", "contactType": "customer support", "name": "קו דמו של מוקדן AI", "availableLanguage": "he"}
+    {"@type": "ContactPoint", "telephone": "+972772223836", "contactType": "customer support", "name": "הסוכן של MKAI", "availableLanguage": "he"}
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -93,10 +95,13 @@
    "@id": "https://m0548540122-sudo.github.io/mkai/#faq",
    "mainEntity": [
     {"@type": "Question", "name": "זה עובד גם ללקוחות עם טלפון כשר?", "acceptedAnswer": {"@type": "Answer", "text": "כן. המוקדן עונה בשיחת טלפון רגילה. המתקשר לא צריך אינטרנט, אפליקציה או סמארטפון."}},
-    {"@type": "Question", "name": "המוקדן באמת מדבר עברית טבעית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לקו הדמו 077-222-3836 ותשמעו בעצמכם."}},
+    {"@type": "Question", "name": "המוקדן באמת מדבר עברית טבעית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לסוכן שלנו 077-222-3836 ותשמעו בעצמכם."}},
     {"@type": "Question", "name": "מה קורה כשהמוקדן לא יודע לענות?", "acceptedAnswer": {"@type": "Answer", "text": "הוא מעביר את השיחה אליכם, או רושם את הפרטים ומבטיח שתחזרו. אתם מחליטים מה מתאים לעסק."}},
+    {"@type": "Question", "name": "הוא יכול לקבוע תורים ביומן שלי?", "acceptedAnswer": {"@type": "Answer", "text": "כן. מחברים אותו ליומן או למערכת שאתם כבר עובדים איתה. הוא בודק מה באמת פנוי, קובע, רושם ביומן ושולח ללקוח אישור במייל או ב־SMS."}},
+    {"@type": "Question", "name": "יש גם צ'אט לאתר?", "acceptedAnswer": {"@type": "Answer", "text": "כן. אותו סוכן עונה גם בכתב: באתר שכבר יש לכם, בוואטסאפ, או באתר חדש שנבנה לכם."}},
+    {"@type": "Question", "name": "אפשר לנסות לפני שמתחייבים?", "acceptedAnswer": {"@type": "Answer", "text": "כן. אפשר לקבל תקופת ניסיון, לראות איך הסוכן עונה ללקוחות אמיתיים, ורק אז להחליט."}},
     {"@type": "Question", "name": "כמה זמן לוקח להקים?", "acceptedAnswer": {"@type": "Answer", "text": "מערכת בסיסית עולה לאוויר תוך ימים בודדים. פרויקטים גדולים יותר לוקחים לפי ההיקף."}},
-    {"@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": {"@type": "Answer", "text": "כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. משאירים פרטים ומקבלים הצעה ברורה, בלי אותיות קטנות."}},
+    {"@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": {"@type": "Answer", "text": "כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. מחייגים לסוכן, קובעים שיחת ייעוץ חינם, ומקבלים הצעה ברורה, בלי אותיות קטנות."}},
     {"@type": "Question", "name": "אני לא טכני בכלל. זה מתאים לי?", "acceptedAnswer": {"@type": "Answer", "text": "בדיוק בשבילכם. את הבנייה, החיבורים והתחזוקה אנחנו עושים. אתם רק נהנים מהתוצאה."}}
    ]
   }
@@ -117,6 +122,7 @@
       </a>
       <nav class="nav__menu" id="nav-menu" aria-label="ניווט ראשי">
         <ul class="nav__links">
+          <li><a class="nav__link" href="#agent">מה הסוכן עושה</a></li>
           <li><a class="nav__link" href="#call">שיחה לדוגמה</a></li>
           <li><a class="nav__link" href="#kosher">טלפון כשר</a></li>
           <li><a class="nav__link" href="#services">שירותים</a></li>
@@ -125,7 +131,7 @@
       </nav>
       <a class="btn btn--amber btn--sm nav__cta" href="tel:+972772223836">
         <svg class="btn__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>חייגו לדמו</span>
+        <span>חייגו לסוכן</span>
       </a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="פתיחת תפריט">
         <span class="nav__toggle-line" aria-hidden="true"></span>
@@ -141,10 +147,10 @@
   <div class="wrap hero__inner">
     <div class="hero__content">
       <h1 id="hero-title" class="hero__title"><span class="hero__title-a">כל שיחה נענית.</span><br><span class="hero__title-b">גם ב־2 בלילה.</span></h1>
-      <p class="lead hero__sub">מוקדן AI שעונה לטלפון של העסק שלכם בעברית טבעית, 24/7. בשיחה רגילה מכל טלפון, גם כשר.</p>
+      <p class="lead hero__sub">סוכן AI שעונה ללקוחות שלכם בטלפון ובצ'אט, בעברית טבעית, 24/7. בודק מה באמת פנוי ביומן שלכם, קובע תור ושולח אישור. מכל טלפון, גם כשר.</p>
       <div class="hero__ctas">
-        <a class="btn btn--amber" href="tel:+972772223836">חייגו לדמו <bdi dir="ltr">077-222-3836</bdi></a>
-        <a class="btn btn--ghost" href="#call">ראו שיחה לדוגמה</a>
+        <a class="btn btn--amber" href="tel:+972772223836">חייגו לסוכן שלנו <bdi dir="ltr">077-222-3836</bdi></a>
+        <button type="button" class="btn btn--ghost" data-chat-open>כתבו לו בצ'אט</button>
       </div>
       <div class="hero__voice">
         <svg class="hero__wave" viewBox="0 0 200 32" width="200" height="32" aria-hidden="true" focusable="false">
@@ -245,6 +251,52 @@
   </div>
 </section>
 <!-- /sections/story.html -->
+<!-- sections/agent.html -->
+<section id="agent" data-module="agent" class="agent section" aria-labelledby="agent-title">
+  <div class="wrap agent__grid">
+    <div class="agent__copy">
+      <p class="agent__eyebrow">זה המוצר</p>
+      <h2 id="agent-title" class="h2">סוכן AI אחד. עונה בטלפון, בצ'אט, וקובע תורים ביומן שלכם.</h2>
+      <p class="lead">עובד וירטואלי שמדבר עם הלקוחות שלכם בעברית טבעית, בכל שעה. הוא לא רק עונה: הוא נכנס ליומן או למערכת שלכם, בודק מה באמת פנוי, קובע, ושולח אישור.</p>
+
+      <ul class="agent__channels" role="list">
+        <li class="agent__ch agent__ch--main">
+          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5h3l1.8 4.6-2.3 1.5a11.5 11.5 0 0 0 5.4 5.4l1.5-2.3 4.6 1.8v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/></svg></span>
+          <div><h3 class="agent__ch-title">בטלפון <span class="agent__tag">המוצר המרכזי</span></h3><p>עונה לכל שיחה בקו של העסק, מכל טלפון, גם כשר.</p></div>
+        </li>
+        <li class="agent__ch">
+          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/></svg></span>
+          <div><h3 class="agent__ch-title">בצ'אט</h3><p>באתר שלכם ובוואטסאפ. <button type="button" class="agent__try" data-chat-open>נסו אותו כאן</button></p></div>
+        </li>
+        <li class="agent__ch">
+          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
+          <div><h3 class="agent__ch-title">מחובר למערכות שלכם</h3><p>יומן גוגל, Outlook, תוכנת התורים, אקסל, מייל ו־SMS.</p></div>
+        </li>
+      </ul>
+    </div>
+
+    <figure class="agent__demo" aria-label="דוגמה: הסוכן קובע תור ביומן של העסק">
+      <p class="agent__bubble agent__bubble--in">אפשר תור לתספורת ביום שלישי אחר הצהריים?</p>
+      <div class="agent__cal">
+        <div class="agent__cal-head"><span class="agent__cal-title">היומן של העסק</span><span class="agent__cal-day">יום שלישי</span></div>
+        <ul class="agent__slots" role="list">
+          <li class="agent__slot is-busy"><bdi dir="ltr">14:00</bdi><span>תפוס</span></li>
+          <li class="agent__slot is-busy"><bdi dir="ltr">15:00</bdi><span>תפוס</span></li>
+          <li class="agent__slot is-pick"><bdi dir="ltr">16:00</bdi><span class="agent__state"><span class="agent__free">פנוי</span><span class="agent__booked">נקבע: דנה</span></span></li>
+          <li class="agent__slot"><bdi dir="ltr">17:30</bdi><span>פנוי</span></li>
+        </ul>
+        <span class="agent__scan" aria-hidden="true"></span>
+      </div>
+      <p class="agent__bubble agent__bubble--out">יש לי ב־<bdi dir="ltr">16:00</bdi>. קבעתי לך, ושלחתי אישור.</p>
+      <figcaption class="agent__done">
+        <span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>נרשם ביומן</span>
+        <span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>אישור במייל וב־SMS</span>
+        <span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>סיכום אליכם</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<!-- /sections/agent.html -->
 <!-- sections/call.html -->
 <section id="call" data-module="call-sim" class="call section" aria-labelledby="call-title">
   <svg class="call__sprite" width="0" height="0" aria-hidden="true" focusable="false">
@@ -260,8 +312,8 @@
 
   <div class="wrap">
     <header class="section__head call__head">
-      <h2 id="call-title" class="h2">ככה מתנהלת שיחה</h2>
-      <p class="lead">בחרו סוג עסק ותראו שיחת טלפון לדוגמה, מתומללת על המסך, מההלו ועד הסיכום שנשלח לבעל העסק.</p>
+      <h2 id="call-title" class="h2">20 שניות, לקוח חדש, וסיכום אצלכם.</h2>
+      <p class="lead">בחרו סוג עסק ותראו שיחה לדוגמה. הסוכן עונה מיד, כמו בן אדם, קובע, ושולח לכם סיכום ברגע שהשיחה נגמרת.</p>
     </header>
 
     <div class="call__tabs" role="tablist" aria-label="סוג העסק בשיחה לדוגמה" data-js-only>
@@ -370,8 +422,8 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>בנוי על תשתית הטלפוניה של ימות המשיח</li>
       </ul>
       <div class="kosher__cta">
-        <a class="btn btn--amber kosher__dial" href="tel:+972772223836">חייגו לדמו <bdi dir="ltr">077-222-3836</bdi></a>
-        <p class="kosher__hint">או נסו כאן: לחצו על המקשים, או הקישו ספרות במקלדת.</p>
+        <a class="btn btn--amber kosher__dial" href="tel:+972772223836">חייגו לסוכן שלנו <bdi dir="ltr">077-222-3836</bdi></a>
+        <p class="kosher__hint"><b>למה מקשים?</b> יש לקוחות, בעיקר מבוגרים, שרגילים ללחוץ "1 לשעות פתיחה". אצלנו הם יכולים ללחוץ, או פשוט לדבר. נסו כאן על המקשים.</p>
       </div>
     </div>
 
@@ -425,8 +477,8 @@
 <section id="services" data-module="services" class="services section" aria-labelledby="services-title">
   <div class="wrap">
     <header class="section__head services__head">
-      <h2 id="services-title" class="h2">מה עוד אנחנו בונים לעסקים</h2>
-      <p class="lead">המוקדן הטלפוני הוא רק ההתחלה. אותה גישה, פשוטה ומדויקת, עובדת גם באתר, בוואטסאפ, באוטומציות ובתוכן.</p>
+      <h2 id="services-title" class="h2">מה אנחנו בונים לעסקים</h2>
+      <p class="lead">בלב: סוכן AI שעונה ללקוחות בטלפון ובצ'אט ומחובר למערכות שלכם. סביבו: אתרים, תוכן ומשחקים, כולם עם אותה רמת גימור.</p>
     </header>
 
     <ul class="services__grid" role="list">
@@ -437,13 +489,13 @@
           <span class="svc__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5h3l1.8 4.6-2.3 1.5a11.5 11.5 0 0 0 5.4 5.4l1.5-2.3 4.6 1.8v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/><path d="M15 3.2a6 6 0 0 1 5.8 5.8"/><path d="M15 6.9a2.3 2.3 0 0 1 2.1 2.1"/></svg>
           </span>
-          <h3 class="svc__title">מוקדן AI טלפוני</h3>
-          <p class="svc__text">עונה לכל שיחה, 24/7, בעברית טבעית. מקבל הזמנות, קובע תורים, עונה על שאלות ומעביר אליכם כשצריך אדם. אף לקוח לא נשאר על הקו בלי מענה.</p>
+          <h3 class="svc__title">סוכן AI טלפוני</h3>
+          <p class="svc__text">עונה לכל שיחה, 24/7, בעברית טבעית. בודק ביומן שלכם מה פנוי, קובע תור, שולח אישור, ומעביר אליכם כשצריך אדם. עובד מכל טלפון, גם כשר, גם בקווי ימות המשיח.</p>
           <ul class="svc__chips" role="list">
-            <li>קביעת תורים</li>
+            <li>תורים ישר ליומן</li>
             <li>קבלת הזמנות</li>
-            <li>מענה לשאלות</li>
-            <li>העברה לנציג</li>
+            <li>אישור במייל וב־SMS</li>
+            <li>גם בטלפון כשר</li>
           </ul>
           <a class="svc__link" href="#call">ראו שיחה לדוגמה</a>
         </div>
@@ -459,18 +511,20 @@
         </div>
       </li>
 
-      <!-- Wide: Yemot HaMashiach lines -->
-      <li class="svc svc--yemot svc--wide" data-key="yemot" data-img style="--tint: var(--violet); --ax: 10%; --ay: 90%">
+      <li class="svc svc--bots svc--wide" data-key="bots" data-img style="--tint: var(--aurora); --ax: 15%; --ay: 15%">
         <div class="svc__media" aria-hidden="true"></div>
         <div class="svc__body">
           <span class="svc__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9.5 6.5h5"/><path d="M9 11h.01M12 11h.01M15 11h.01M9 14h.01M12 14h.01M15 14h.01M9 17h.01M12 17h.01M15 17h.01"/></svg>
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/><path d="M9 9.75v1M15 9.75v1"/><path d="M9.5 13.5a3.6 3.6 0 0 0 5 0"/></svg>
           </span>
-          <h3 class="svc__title">קווי AI בימות המשיח</h3>
-          <p class="svc__text">קו טלפון חכם שמשוחח עם המתקשרים, נותן מידע ושירות, ועובד מכל טלפון. גם כשר, גם בלי אינטרנט.</p>
-        </div>
-        <div class="svc__keypad" aria-hidden="true">
-          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>*</span><span>0</span><span>#</span>
+          <h3 class="svc__title">אותו סוכן, גם בצ'אט</h3>
+          <p class="svc__text">מוסיפים אותו לאתר שכבר יש לכם, או בונים לכם אתר חדש עם צ'אט מובנה. עונה ללקוחות, קובע תורים ואוסף פניות, גם בוואטסאפ.</p>
+          <ul class="svc__chips" role="list">
+            <li>באתר הקיים שלכם</li>
+            <li>וואטסאפ</li>
+            <li>קביעת תורים</li>
+          </ul>
+          <button type="button" class="svc__link" data-chat-open>נסו אותו עכשיו</button>
         </div>
       </li>
 
@@ -480,47 +534,8 @@
           <span class="svc__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/><path d="M6 6.25h.01M8.5 6.25h.01"/><path d="M7 12.5h6M7 15.5h10"/></svg>
           </span>
-          <h3 class="svc__title">אתרים ודפי נחיתה</h3>
-          <p class="svc__text">מהירים, נקיים ומותאמים לנייד. בנויים כדי שמבקר יהפוך לפנייה.</p>
-        </div>
-      </li>
-
-      <li class="svc svc--bots" data-key="bots" data-img style="--tint: var(--aurora); --ax: 15%; --ay: 15%">
-        <div class="svc__media" aria-hidden="true"></div>
-        <div class="svc__body">
-          <span class="svc__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/><path d="M9 9.75v1M15 9.75v1"/><path d="M9.5 13.5a3.6 3.6 0 0 0 5 0"/></svg>
-          </span>
-          <h3 class="svc__title">בוטים חכמים</h3>
-          <p class="svc__text">באתר, בוואטסאפ ובטלגרם. עונים ללקוחות, אוספים פרטים ומסננים פניות, גם כשאתם עסוקים.</p>
-        </div>
-      </li>
-
-      <li class="svc svc--agents svc--wide" data-key="agents" data-img style="--tint: var(--violet); --ax: 92%; --ay: 50%">
-        <div class="svc__media" aria-hidden="true"></div>
-        <div class="svc__body">
-          <span class="svc__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5l1.9 4.9 4.9 1.9-4.9 1.9L11 17.1l-1.9-4.9-4.9-1.9 4.9-1.9z"/><path d="M18.5 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
-          </span>
-          <h3 class="svc__title">סוכני AI מותאמים</h3>
-          <p class="svc__text">עוזר שמכיר את העסק שלכם לעומק, ועונה כמו העובד הכי ותיק.</p>
-          <ul class="svc__chips" role="list">
-            <li>מסמכים</li>
-            <li>מחירון</li>
-            <li>נהלים</li>
-            <li>שאלות נפוצות</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="svc svc--automation" data-key="automation" data-img style="--tint: var(--ice); --ax: 10%; --ay: 85%">
-        <div class="svc__media" aria-hidden="true"></div>
-        <div class="svc__body">
-          <span class="svc__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 3 3v6.5"/><path d="M15.5 18H9a3 3 0 0 1-3-3V8.5"/><path d="M16 13.5l2 2 2-2"/><path d="M8 10.5l-2-2-2 2"/></svg>
-          </span>
-          <h3 class="svc__title">אוטומציות לעסק</h3>
-          <p class="svc__text">טפסים, יומן, אקסל ומיילים מדברים זה עם זה, והעבודה השחורה קורית לבד.</p>
+          <h3 class="svc__title">אתרים שמביאים פניות</h3>
+          <p class="svc__text">כמו האתר הזה: מהירים, בעברית מלאה, עם תנועה, ומותאמים לכל מסך. אפשר גם עם צ'אט AI מובנה.</p>
         </div>
       </li>
 
@@ -531,7 +546,7 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3"/><path d="M7 10v4M10 9v6M13 11v2"/></svg>
           </span>
           <h3 class="svc__title">וידאו ותוכן AI</h3>
-          <p class="svc__text">סרטונים, קריינות ותוכן שיווקי. מהר, ובאיכות שלא מתביישים בה.</p>
+          <p class="svc__text">סרטוני פרסום, קריינות ותוכן לרשתות. מהר, ובאיכות שלא מתביישים בה.</p>
         </div>
       </li>
 
@@ -546,17 +561,24 @@
         </div>
       </li>
 
-      <li class="svc svc--consult svc--wide" data-key="consult" data-img style="--tint: var(--ice); --ax: 50%; --ay: 100%">
+
+      <li class="svc svc--agents svc--wide" data-key="agents" data-img style="--tint: var(--violet); --ax: 92%; --ay: 50%">
         <div class="svc__media" aria-hidden="true"></div>
         <div class="svc__body">
           <span class="svc__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5l1.9 4.9 4.9 1.9-4.9 1.9L11 17.1l-1.9-4.9-4.9-1.9 4.9-1.9z"/><path d="M18.5 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
           </span>
-          <h3 class="svc__title">ייעוץ והטמעה</h3>
-          <p class="svc__text">רוצים להתחיל עם AI ולא יודעים מאיפה? בונים יחד תוכנית פשוטה, צעד אחר צעד, שמתחילה במה שהכי חוסך לכם זמן.</p>
+          <h3 class="svc__title">פרויקטים מותאמים</h3>
+          <p class="svc__text">סוכן שמכיר את המסמכים והנהלים שלכם, אוטומציות בין היומן, האקסל והמיילים, או ליווי צעד אחר צעד. כל פרויקט מתחיל בבדיקה חינם: מה אפשר ומה הכי משתלם.</p>
+          <ul class="svc__chips" role="list">
+            <li>סוכנים</li>
+            <li>אוטומציות</li>
+            <li>ייעוץ והטמעה</li>
+          </ul>
+          <a class="svc__link" href="#contact">בואו נבדוק יחד</a>
         </div>
-        <a class="svc__link svc__link--end" href="#contact">בואו נדבר</a>
       </li>
+
     </ul>
   </div>
 </section>
@@ -614,7 +636,7 @@
         <p class="calc__year" aria-hidden="true">בשנה: <bdi dir="ltr" class="calc__yearly">₪135,000</bdi></p>
         <p class="calc__punch">זה הכסף שהולך היום למתחרה. מוקדן AI עונה גם לשיחות האלה.</p>
         <div class="calc__cta">
-          <a class="btn btn--amber" href="tel:+972772223836">חייגו לדמו <bdi dir="ltr">077-222-3836</bdi></a>
+          <a class="btn btn--amber" href="tel:+972772223836">חייגו לסוכן שלנו <bdi dir="ltr">077-222-3836</bdi></a>
         </div>
         <p class="calc__note">המחשה בלבד, לפי הנתונים שהזנתם.</p>
       </div>
@@ -671,17 +693,18 @@
 <section id="cobbler" data-module="cobbler" class="cobbler section" aria-labelledby="cobbler-title">
   <div class="wrap cobbler__inner">
     <div class="cobbler__copy">
-      <h2 id="cobbler-title" class="h2">האתר הזה הוא הדוגמה</h2>
-      <p class="lead">גם אתרים כאלה אנחנו בונים לעסקים: מהירים, נגישים, בעברית מלאה, ועובדים יפה בכל מסך.</p>
+      <h2 id="cobbler-title" class="h2">האתר שאתם גוללים עכשיו? אנחנו בנינו אותו.</h2>
+      <p class="lead">גם אתרים כאלה אנחנו בונים לעסקים: מהירים, נגישים, בעברית מלאה, עם תנועה ועם צ'אט AI מובנה. רוצים לראות איך הוא בנוי מבפנים? לחצו.</p>
       <button type="button" class="btn btn--ghost cobbler__toggle" aria-pressed="false">
         <svg class="btn__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3.5 3.5h17v17h-17zM3.5 9.5h17M9.5 9.5v11" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
-        <span class="cobbler__toggle-text">הצג שלד</span>
+        <span class="cobbler__toggle-text">הציצו מאחורי הקלעים</span>
       </button>
       <p class="cobbler__hint" role="status" aria-live="polite"></p>
     </div>
     <ol class="cobbler__map ltr" aria-hidden="true">
       <li style="--h:3">hero</li>
       <li style="--h:4">story</li>
+      <li style="--h:3">agent</li>
       <li style="--h:3">call</li>
       <li style="--h:2">kosher</li>
       <li style="--h:3">services</li>
@@ -699,7 +722,7 @@
   <div class="wrap faq__grid">
     <header class="section__head faq__head">
       <h2 id="faq-title" class="h2">שאלות שעולות הרבה</h2>
-      <p class="lead">לא מצאתם תשובה? חייגו לקו הדמו ושאלו את המוקדן בעצמו.</p>
+      <p class="lead">לא מצאתם תשובה? חייגו לסוכן שלנו ושאלו אותו בעצמכם. ככה בדיוק הוא יענה גם ללקוחות שלכם.</p>
       <a class="faq__call" href="tel:+972772223836">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <bdi dir="ltr">077-222-3836</bdi>
@@ -713,11 +736,23 @@
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text">המוקדן באמת מדבר עברית טבעית?</span><span class="faq__icon" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לקו הדמו <a href="tel:+972772223836"><bdi dir="ltr">077-222-3836</bdi></a> ותשמעו בעצמכם.</p></div>
+        <div class="faq__a"><p>כן. הוא מבין דיבור חופשי ועונה בקול טבעי. הדרך הכי פשוטה לבדוק: חייגו לסוכן שלנו <a href="tel:+972772223836"><bdi dir="ltr">077-222-3836</bdi></a> ותשמעו בעצמכם.</p></div>
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text">מה קורה כשהמוקדן לא יודע לענות?</span><span class="faq__icon" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>הוא מעביר את השיחה אליכם, או רושם את הפרטים ומבטיח שתחזרו. אתם מחליטים מה מתאים לעסק.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text">הוא יכול לקבוע תורים ביומן שלי?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>כן. מחברים אותו ליומן או למערכת שאתם כבר עובדים איתה. הוא בודק מה באמת פנוי, קובע, רושם ביומן ושולח ללקוח אישור במייל או ב־SMS.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text">יש גם צ'אט לאתר?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>כן. אותו סוכן עונה גם בכתב: באתר שכבר יש לכם, בוואטסאפ, או באתר חדש שנבנה לכם. נסו אותו כאן, בכפתור הצ'אט שבפינה.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text">אפשר לנסות לפני שמתחייבים?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>כן. אפשר לקבל תקופת ניסיון, לראות איך הסוכן עונה ללקוחות אמיתיים, ורק אז להחליט.</p></div>
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text">כמה זמן לוקח להקים?</span><span class="faq__icon" aria-hidden="true"></span></summary>
@@ -725,7 +760,7 @@
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text">כמה זה עולה?</span><span class="faq__icon" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. משאירים פרטים ומקבלים הצעה ברורה, בלי אותיות קטנות.</p></div>
+        <div class="faq__a"><p>כל עסק שונה, ולכן המחיר נקבע אחרי שיחת היכרות קצרה. מחייגים לסוכן, קובעים שיחת ייעוץ חינם, ומקבלים הצעה ברורה, בלי אותיות קטנות.</p></div>
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text">אני לא טכני בכלל. זה מתאים לי?</span><span class="faq__icon" aria-hidden="true"></span></summary>
@@ -739,64 +774,37 @@
 <section id="contact" data-module="contact" class="contact section" aria-labelledby="contact-title">
   <div class="wrap">
     <header class="section__head contact__head">
-      <h2 id="contact-title" class="h2">רוצים קו כזה לעסק שלכם?</h2>
-      <p class="lead">הכי מהיר: חייגו עכשיו לקו הדמו ותשמעו את המוקדן עונה. מעדיפים שנחזור אליכם? השאירו פרטים.</p>
+      <p class="contact__eyebrow">ככה אנחנו עובדים</p>
+      <h2 id="contact-title" class="h2">חייגו עכשיו לסוכן שלנו.</h2>
+      <p class="lead">הוא יענה לכם, יספר מה הוא יודע לעשות, ויקבע לכם שיחת ייעוץ בחינם. הסוכן שעונה לכם הוא בדיוק מה שהלקוחות שלכם יקבלו.</p>
     </header>
 
-    <a class="contact__phone" href="tel:+972772223836" aria-label="חייגו לקו הדמו 077-222-3836">
+    <a class="contact__phone" href="tel:+972772223836" aria-label="חייגו לסוכן שלנו 077-222-3836">
       <bdi class="contact__digits" dir="ltr">077-222-3836</bdi>
     </a>
 
-    <div class="contact__grid">
-      <form class="contact__form" action="#contact" method="get" autocomplete="on">
-        <div class="contact__field">
-          <label for="lead-name">שם</label>
-          <input id="lead-name" name="name" type="text" autocomplete="name" required aria-describedby="lead-name-err">
-          <p class="contact__err" id="lead-name-err"></p>
-        </div>
-        <div class="contact__field">
-          <label for="lead-phone">טלפון</label>
-          <input id="lead-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required aria-describedby="lead-phone-err">
-          <p class="contact__err" id="lead-phone-err"></p>
-        </div>
-        <div class="contact__field">
-          <label for="lead-biz">סוג העסק <span class="contact__opt">(לא חובה)</span></label>
-          <span class="contact__select"><select id="lead-biz" name="business">
-            <option value="">בחרו</option>
-            <option>מספרה או טיפוח</option>
-            <option>מרפאה או קליניקה</option>
-            <option>מסעדה או אוכל</option>
-            <option>חנות</option>
-            <option>בעל מקצוע ושירותים</option>
-            <option>מוסד או ארגון</option>
-            <option>אחר</option>
-          </select></span>
-        </div>
-        <div class="contact__field contact__field--wide">
-          <label for="lead-msg">מה תרצו שהמוקדן יעשה? <span class="contact__opt">(לא חובה)</span></label>
-          <textarea id="lead-msg" name="message" rows="4"></textarea>
-        </div>
-        <div class="contact__hp" aria-hidden="true">
-          <label for="lead-company">חברה</label>
-          <input id="lead-company" name="company" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="contact__actions contact__field--wide">
-          <button class="btn btn--amber contact__submit" type="submit">שלחו פרטים</button>
-          <p class="contact__privacy">הפרטים משמשים רק כדי לחזור אליכם. <a href="privacy.html">מדיניות פרטיות</a></p>
-        </div>
-        <p class="contact__status contact__field--wide" role="status" aria-live="polite"></p>
-        <noscript><p class="contact__privacy contact__field--wide">שליחת הטופס דורשת JavaScript. אפשר פשוט לחייג לקו למעלה.</p></noscript>
-      </form>
-
-      <aside class="contact__aside" aria-label="מה קורה אחרי שמשאירים פרטים">
-        <h3 class="contact__aside-title">מה קורה אחר כך</h3>
-        <ul class="contact__next">
-          <li>חוזרים אליכם לשיחת היכרות קצרה.</li>
-          <li>מקבלים הצעה ברורה לפי מה שהעסק צריך.</li>
-          <li>אין התחייבות, ואין ספאם.</li>
-        </ul>
-      </aside>
+    <div class="contact__actions-row">
+      <a class="btn btn--amber" href="tel:+972772223836">חייגו לסוכן</a>
+      <button type="button" class="btn btn--ghost" data-chat-open>מעדיפים לכתוב? פתחו צ'אט</button>
     </div>
+
+    <ol class="contact__steps">
+      <li class="contact__step">
+        <span class="contact__num" aria-hidden="true">1</span>
+        <h3 class="contact__step-title">מחייגים או כותבים</h3>
+        <p>הסוכן עונה מיד, בכל שעה, ושואל כמה שאלות על העסק.</p>
+      </li>
+      <li class="contact__step">
+        <span class="contact__num" aria-hidden="true">2</span>
+        <h3 class="contact__step-title">שיחת ייעוץ חינם</h3>
+        <p>הוא קובע לכם מועד, ואנחנו בונים יחד מה הסוכן שלכם יעשה.</p>
+      </li>
+      <li class="contact__step">
+        <span class="contact__num" aria-hidden="true">3</span>
+        <h3 class="contact__step-title">תקופת ניסיון</h3>
+        <p>אפשר לקבל תקופת ניסיון, לראות אותו עונה ללקוחות אמיתיים, ורק אז להחליט.</p>
+      </li>
+    </ol>
   </div>
 </section>
 <!-- /sections/contact.html -->
@@ -811,16 +819,38 @@
           </svg>
           <span>MKAI</span>
         </a>
-        <p class="footer__tag">מוקדן AI ושירותי בינה מלאכותית לעסקים קטנים. עונה לכל שיחה, גם בטלפון כשר.</p>
+        <p class="footer__tag">סוכני AI לעסקים: עונים בטלפון ובצ'אט, קובעים תורים ביומן, 24/7. גם בטלפון כשר.</p>
       </div>
       <ul class="footer__links">
-        <li><a href="tel:+972772223836">קו הדמו <bdi dir="ltr">077-222-3836</bdi></a></li>
+        <li><a href="tel:+972772223836">הסוכן שלנו <bdi dir="ltr">077-222-3836</bdi></a></li>
         <li><a href="accessibility.html">הצהרת נגישות</a></li>
         <li><a href="privacy.html">מדיניות פרטיות</a></li>
       </ul>
       <p class="footer__copy">© 2026 MKAI</p>
     </div>
   </footer>
+
+  <div class="chat" id="chat">
+    <button class="chat__fab" type="button" aria-expanded="false" aria-controls="chat-panel">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M8.5 10.75h.01M12 10.75h.01M15.5 10.75h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span class="chat__fab-text">צ'אט עם הסוכן</span>
+    </button>
+    <section class="chat__panel" id="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+      <header class="chat__head">
+        <span class="chat__avatar" aria-hidden="true"><svg viewBox="0 0 40 24" width="28" height="18"><path d="M2 12h5l3-7 5 14 5-17 5 17 4-10 3 3h6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="chat__who"><h2 id="chat-title" class="chat__title">הסוכן של MKAI</h2><p class="chat__status"><span class="chat__dot" aria-hidden="true"></span>עונה עכשיו</p></div>
+        <button class="chat__close" type="button" aria-label="סגירת הצ'אט"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </header>
+      <div class="chat__log" role="log" aria-live="polite"></div>
+      <div class="chat__quick"></div>
+      <form class="chat__form" autocomplete="off">
+        <label class="visually-hidden" for="chat-input">ההודעה שלכם</label>
+        <input class="chat__input" id="chat-input" type="text" maxlength="700" placeholder="כתבו לסוכן...">
+        <button class="chat__send" type="submit" aria-label="שליחה"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12 4 4l3 8-3 8z" fill="currentColor" transform="rotate(180 12 12)"/></svg></button>
+      </form>
+      <p class="chat__note">זה סוכן AI. אל תשתפו פרטים רגישים.</p>
+    </section>
+  </div>
 
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
