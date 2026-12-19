@@ -1,6 +1,8 @@
 // MKAI main: environment detection, smooth scroll, nav, lazy section modules.
 // Libraries are UMD globals loaded with `defer` before this module.
 import config from "./config.js";
+// Same version stamp as this file (set by tools/build.py), so modules never come from an old cache.
+const VER = (() => { try { return new URL(import.meta.url).search; } catch (_) { return ""; } })();
 
 const root = document.documentElement;
 const mq = (q) => window.matchMedia(q);
@@ -123,7 +125,7 @@ async function doLoad(section) {
   if (!name || cleanups.has(section) || !/^[a-z0-9-]+$/.test(name)) return;
   cleanups.set(section, null);
   try {
-    const mod = await import(`./modules/${name}.js`);
+    const mod = await import(`./modules/${name}.js${VER}`);
     if (typeof mod.init === "function") {
       const cleanup = mod.init(section, ctx);
       cleanups.set(section, typeof cleanup === "function" ? cleanup : null);
@@ -307,7 +309,7 @@ document.addEventListener("visibilitychange", () => {
   let chatApi = null;
   const openChat = async () => {
     if (!chatApi) {
-      try { chatApi = (await import("./modules/chat.js")).mount(config); } catch (_) { chatApi = null; }
+      try { chatApi = (await import(`./modules/chat.js${VER}`)).mount(config); } catch (_) { chatApi = null; }
     }
     if (chatApi) chatApi.open();
   };
