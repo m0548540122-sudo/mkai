@@ -1,11 +1,13 @@
 // Scripted example calls for the #call simulator (js/modules/call-sim.js).
 // Fictional example businesses and callers. Natural spoken Hebrew.
 // who: "ai" (the MKAI line) | "caller" | "system" (status line inside the call)
+// audio: recorded voice (made with tools in docs/voice/), one [start, end] per turn. Change a line = re-record it.
 // Never put the owner's name or a real phone number here.
 
 export const CALLS = [
   {
     id: "barber",
+    audio: [[0.25, 4.43], [4.88, 7.51], [7.66, 10.19], [10.64, 11.11], [11.26, 14.59]], // start/end second of each turn in audio/calls/barber.mp3 (Gemini TTS, agent replies instantly)
     tab: "מספרה",
     name: "מספרת השכונה",
     icon: "barber",
@@ -25,6 +27,7 @@ export const CALLS = [
   },
   {
     id: "dental",
+    audio: [[0.25, 2.78], [3.23, 6.21], [6.36, 9.88], [10.33, 12.44], [12.59, 15.77]], // start/end second of each turn in audio/calls/dental.mp3 (Gemini TTS, agent replies instantly)
     tab: "מרפאת שיניים",
     name: "מרפאת השיניים",
     icon: "tooth",
@@ -44,6 +47,7 @@ export const CALLS = [
   },
   {
     id: "pizza",
+    audio: [[0.25, 2.92], [3.37, 7.35], [7.5, 9.01], [9.46, 10.54], [10.69, 14.53]], // start/end second of each turn in audio/calls/pizza.mp3 (Gemini TTS, agent replies instantly)
     tab: "פיצרייה",
     name: "פיצריית הפינה",
     icon: "pizza",
@@ -63,6 +67,7 @@ export const CALLS = [
   },
   {
     id: "bikes",
+    audio: [[0.25, 2.77], [3.22, 5.72], [5.87, 8.59], [9.04, 9.96], [10.11, 13.27]], // start/end second of each turn in audio/calls/bikes.mp3 (Gemini TTS, agent replies instantly)
     tab: "חנות אופניים",
     name: "חנות האופניים",
     icon: "bike",

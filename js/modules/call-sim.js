@@ -201,10 +201,10 @@ export function init(section, ctx = {}) {
   }
   function refreshVoice() {
     voice = pickVoice();
-    if (voiceBtn) voiceBtn.hidden = !voice;
+    if (voiceBtn) voiceBtn.hidden = !voice && !CALLS.some((c) => c.audio);
   }
+  refreshVoice();
   if (synth) {
-    refreshVoice();
     on(synth, "voiceschanged", refreshVoice);
   }
   function speak(turn, token) {
@@ -224,7 +224,53 @@ export function init(section, ctx = {}) {
       synth.speak(u);
     });
   }
-  function stopSpeech() { if (synth) synth.cancel(); }
+  function stopSpeech() {
+    if (synth) synth.cancel();
+    if (audioEl) { audioEl.pause(); audioEl = null; }
+  }
+
+  /* ---------- recorded voice: bubbles follow the real audio ---------- */
+  let audioEl = null;
+  async function playRecorded(c, token) {
+    const el = new Audio(`audio/calls/${c.id}.mp3`);
+    el.preload = "auto";
+    audioEl = el;
+    try { await el.play(); } catch (_) { audioEl = null; return false; }
+    const at = (sec) => new Promise((res) => {
+      const check = () => {
+        if (token !== run || audioEl !== el) return res(false);
+        if (el.ended || el.currentTime >= sec) return res(true);
+        const t = setTimeout(check, 40);
+        timers.add(t);
+      };
+      check();
+    });
+    let prevWho = null;
+    for (let i = 0; i < c.turns.length; i++) {
+      const turn = c.turns[i];
+      const [start, end] = c.audio[i] || [0, 0];
+      if (turn.who === "caller") {
+        const dots = typing("caller");
+        log.append(dots);
+        trim();
+        if (!(await at(start))) { dots.remove(); return token === run; }
+        dots.replaceWith(bubble(turn, true));
+      } else {
+        if (!(await at(start))) return token === run;
+        const b = bubble(turn, true);
+        if (prevWho === "caller") b.append(fastTag());
+        log.append(b);
+      }
+      trim();
+      prevWho = turn.who;
+      setSpeaker(turn.who);
+      if (!(await at(end))) return token === run;
+      setSpeaker(null);
+    }
+    await new Promise((res) => { if (el.ended) res(); else { el.onended = res; const t = setTimeout(res, 1500); timers.add(t); } });
+    audioEl = null;
+    return true;
+  }
 
   /* ---------- playback ---------- */
   function renderStatic(c) {
@@ -263,8 +309,14 @@ export function init(section, ctx = {}) {
     ensureLoop();
 
     let prevWho = null;
-    if (!(await sleep(250, token))) return;
-    for (const turn of c.turns) {
+    if (speakMode && c.audio) {
+      const ok = await playRecorded(c, token);
+      if (token !== run) return;
+      if (!ok) { speakMode = false; syncVoiceBtn(); }
+    }
+    const recorded = speakMode && c.audio && log.children.length > 0;
+    if (!recorded && !(await sleep(250, token))) return;
+    for (const turn of (recorded ? [] : c.turns)) {
       if (turn.who === "system") {
         if (!(await sleep(500, token))) return;
         log.append(bubble(turn, true));
@@ -324,8 +376,8 @@ export function init(section, ctx = {}) {
   on(voiceBtn, "click", () => {
     speakMode = !speakMode;
     syncVoiceBtn();
-    if (speakMode) play(current);
-    else stopSpeech();
+    stopSpeech();
+    play(current);
   });
 
   /* ---------- visibility ---------- */
