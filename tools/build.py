@@ -39,15 +39,33 @@ def bundle_and_version(html: str) -> str:
     ver = h.hexdigest()[:10]
     first = True
 
+    # The CSS goes inside the page itself: on a slow mobile line every extra
+    # file costs a round trip before anything can be drawn. css/site.css is
+    # still written for other pages and for reading.
+    inline = css.replace('url("../', 'url("').replace("</style", "<\\/style")
+    preload = "".join(f'  <link rel="modulepreload" href="{u}">\n' for u in early_modules(ver))
+
     def one(m: re.Match) -> str:
         nonlocal first
         if first:
             first = False
-            return f'  <link rel="stylesheet" href="css/site.css?v={ver}">\n'
+            return f"  <style>\n{inline}  </style>\n{preload}"
         return ""
 
     html = CSS_LINK.sub(one, html)
     return SCRIPT_SRC.sub(lambda m: f"{m.group(1)}{m.group(2)}?v={ver}{m.group(3)}", html)
+
+
+def early_modules(ver: str) -> list:
+    """JS the first screen needs, fetched in parallel instead of one after another.
+    URLs must match the import exactly: modules imported with a plain path
+    (config.js, hero-shader.js) carry no version stamp."""
+    return [
+        f"js/main.js?v={ver}",
+        "js/config.js",
+        f"js/modules/hero.js?v={ver}",
+        "js/modules/hero-shader.js",
+    ]
 
 
 def main() -> int:
