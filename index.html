@@ -29,7 +29,7 @@
 
   <script>document.documentElement.classList.add("js");</script>
 
-  <link rel="stylesheet" href="css/site.css?v=4d0991f6c3">
+  <link rel="stylesheet" href="css/site.css?v=7b4c51bde6">
 
   <script type="application/ld+json">
 {
@@ -237,26 +237,28 @@
 <!-- /sections/story.html -->
 <!-- sections/agent.html -->
 <section id="agent" data-module="agent" class="agent section" aria-labelledby="agent-title">
+  <div class="agent__pin">
   <div class="wrap agent__grid">
     <div class="agent__copy">
       <p class="agent__eyebrow">זה המוצר</p>
       <h2 id="agent-title" class="h2">סוכן AI אחד. עונה בטלפון, בצ'אט, וקובע תורים ביומן שלכם.</h2>
       <p class="lead">עובד וירטואלי שמדבר עם הלקוחות שלכם בעברית טבעית, בכל שעה. הוא לא רק עונה: הוא נכנס ליומן או למערכת שלכם, בודק מה באמת פנוי, קובע, ושולח אישור.</p>
 
-      <ul class="agent__channels" role="list">
-        <li class="agent__ch agent__ch--main">
-          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5h3l1.8 4.6-2.3 1.5a11.5 11.5 0 0 0 5.4 5.4l1.5-2.3 4.6 1.8v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/></svg></span>
-          <div><h3 class="agent__ch-title">בטלפון <span class="agent__tag">המוצר המרכזי</span></h3><p>עונה לכל שיחה בקו של העסק, מכל טלפון, גם כשר.</p></div>
-        </li>
-        <li class="agent__ch">
-          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/></svg></span>
-          <div><h3 class="agent__ch-title">בצ'אט</h3><p>באתר שלכם ובוואטסאפ. <button type="button" class="agent__try" data-chat-open>נסו אותו כאן</button></p></div>
-        </li>
-        <li class="agent__ch">
-          <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
-          <div><h3 class="agent__ch-title">מחובר למערכות שלכם</h3><p>יומן גוגל, Outlook, תוכנת התורים, אקסל, מייל ו־SMS.</p></div>
-        </li>
-      </ul>
+      <div class="agent__flow">
+        <svg class="agent__line" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="agent__line-ghost" d="M20 0 C 34 60, 6 140, 20 200 S 34 340, 20 400 S 6 540, 20 600 S 34 740, 20 800 S 6 940, 20 1000"/>
+          <path class="agent__line-ink" pathLength="1" d="M20 0 C 34 60, 6 140, 20 200 S 34 340, 20 400 S 6 540, 20 600 S 34 740, 20 800 S 6 940, 20 1000"/>
+        </svg>
+        <span class="agent__rider" aria-hidden="true"></span>
+        <ol class="agent__steps" aria-live="polite">
+          <li class="agent__step"><b>לקוחה מתקשרת</b><span>02:14 בלילה. העסק סגור, הטלפון לא.</span></li>
+          <li class="agent__step"><b>הסוכן עונה מיד</b><span>תוך שנייה, בעברית טבעית, בלי "אנא המתן".</span></li>
+          <li class="agent__step"><b>בודק ביומן שלכם</b><span>רואה מה באמת פנוי, לא מנחש.</span></li>
+          <li class="agent__step"><b>קובע ורושם</b><span>התור נכנס ליומן, בלי כפל הזמנות.</span></li>
+          <li class="agent__step"><b>אישור וסיכום</b><span>ללקוחה SMS, ולכם סיכום של כל השיחה.</span></li>
+        </ol>
+        <p class="agent__clock" aria-hidden="true"><span>משך השיחה</span> <bdi dir="ltr" class="agent__time">00:00</bdi></p>
+      </div>
     </div>
 
     <figure class="agent__demo" aria-label="דוגמה: הסוכן קובע תור ביומן של העסק">
@@ -278,6 +280,23 @@
         <span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>סיכום אליכם</span>
       </figcaption>
     </figure>
+  </div>
+  </div>
+  <div class="wrap agent__more">
+    <ul class="agent__channels" role="list">
+      <li class="agent__ch agent__ch--main">
+        <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5h3l1.8 4.6-2.3 1.5a11.5 11.5 0 0 0 5.4 5.4l1.5-2.3 4.6 1.8v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/></svg></span>
+        <div><h3 class="agent__ch-title">בטלפון <span class="agent__tag">המוצר המרכזי</span></h3><p>עונה לכל שיחה בקו של העסק, מכל טלפון, גם כשר.</p></div>
+      </li>
+      <li class="agent__ch">
+        <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/></svg></span>
+        <div><h3 class="agent__ch-title">בצ'אט</h3><p>באתר שלכם ובוואטסאפ. <button type="button" class="agent__try" data-chat-open>נסו אותו כאן</button></p></div>
+      </li>
+      <li class="agent__ch">
+        <span class="agent__ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
+        <div><h3 class="agent__ch-title">מחובר למערכות שלכם</h3><p>יומן גוגל, Outlook, תוכנת התורים, אקסל, מייל ו־SMS.</p></div>
+      </li>
+    </ul>
   </div>
 </section>
 <!-- /sections/agent.html -->
@@ -836,10 +855,10 @@
     </section>
   </div>
 
-  <script src="vendor/gsap.min.js?v=4d0991f6c3" defer></script>
-  <script src="vendor/ScrollTrigger.min.js?v=4d0991f6c3" defer></script>
-  <script src="vendor/SplitText.min.js?v=4d0991f6c3" defer></script>
-  <script src="vendor/lenis.min.js?v=4d0991f6c3" defer></script>
-  <script type="module" src="js/main.js?v=4d0991f6c3"></script>
+  <script src="vendor/gsap.min.js?v=7b4c51bde6" defer></script>
+  <script src="vendor/ScrollTrigger.min.js?v=7b4c51bde6" defer></script>
+  <script src="vendor/SplitText.min.js?v=7b4c51bde6" defer></script>
+  <script src="vendor/lenis.min.js?v=7b4c51bde6" defer></script>
+  <script type="module" src="js/main.js?v=7b4c51bde6"></script>
 </body>
 </html>

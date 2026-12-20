@@ -1402,6 +1402,100 @@ html.nav-open .nav {
   .agent.is-armed .agent__done span { opacity: 1; transform: none; }
 }
 
+/* ---------- the call as a drawn line (static: everything shown) ---------- */
+.agent__flow { position: relative; padding-inline-start: 2.75rem; margin-block-start: var(--s2); }
+.agent__line { position: absolute; inset-block: 0.4rem; inset-inline-start: 0; inline-size: 2rem; block-size: calc(100% - 0.8rem); overflow: visible; }
+.agent__line path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.agent__line-ghost { stroke: var(--line-strong); stroke-width: 1.5; stroke-dasharray: 3 6; }
+.agent__line-ink { stroke: var(--aurora); stroke-width: 2.5; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--aurora) 70%, transparent)); }
+.agent__rider { display: none; }
+.agent__steps { display: grid; gap: var(--s3); }
+.agent__step { display: grid; gap: 0.1rem; }
+.agent__step b { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--text); }
+.agent__step span { color: var(--muted); font-size: var(--fs-small); }
+.agent__clock { display: none; }
+.agent__more { padding-block-start: clamp(var(--s7), 2rem + 3vw, var(--s9)); }
+.agent__more .agent__channels { margin: 0; }
+@media (min-width: 900px) { .agent__more .agent__channels { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- stage mode (JS, motion allowed): the section pins and the scroll plays the call ---------- */
+.agent.is-stage { padding-block: 0; overflow: visible; }
+.agent.is-stage .agent__track { block-size: 380svh; position: relative; }
+.agent.is-stage .agent__pin {
+  position: sticky;
+  inset-block-start: 0;
+  block-size: 100svh;
+  display: grid;
+  align-items: center;
+  padding-block: calc(var(--nav-h, 64px) + var(--s4)) var(--s5);
+  overflow: clip;
+}
+.agent.is-stage .agent__more { padding-block: var(--s6) var(--section-pad); }
+.agent.is-stage .agent__copy { gap: var(--s4); }
+.agent.is-stage .agent__copy .lead { display: none; }
+.agent.is-stage .agent__line path { vector-effect: none; }
+.agent.is-stage .agent__line-ink { stroke-dasharray: 1 1; stroke-dashoffset: var(--draw, 1); }
+.agent.is-stage .agent__rider {
+  display: block;
+  position: absolute;
+  left: 0; /* physical on purpose: JS writes x in SVG (left-to-right) coordinates */
+  top: 0;
+  inline-size: 14px;
+  block-size: 14px;
+  margin: -7px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--aurora) 30%, transparent), 0 0 22px 4px color-mix(in srgb, var(--aurora) 70%, transparent);
+  transform: translate3d(var(--rx, 16px), var(--ry, 0px), 0);
+  will-change: transform;
+}
+.agent.is-stage .agent__step { opacity: 0.32; transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+.agent.is-stage .agent__step.is-past { opacity: 0.6; }
+.agent.is-stage .agent__step.is-active { opacity: 1; }
+.agent.is-stage .agent__step.is-active b { color: var(--aurora); }
+.agent.is-stage .agent__clock {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s2);
+  margin-block-start: var(--s4);
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+.agent.is-stage .agent__time { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+
+/* demo beats, switched by JS classes (b1..b5) instead of the timed play */
+.agent.is-stage .agent__bubble,
+.agent.is-stage .agent__cal,
+.agent.is-stage .agent__done span { transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+.agent.is-stage:not(.b1) .agent__bubble--in { opacity: 0; transform: translateY(10px); }
+.agent.is-stage:not(.b2) .agent__cal { opacity: 0.35; }
+.agent.is-stage:not(.b4) .agent__bubble--out { opacity: 0; transform: translateY(10px); }
+.agent.is-stage:not(.b5) .agent__done span { opacity: 0; transform: translateY(8px); }
+.agent.is-stage.b5 .agent__done span:nth-child(2) { transition-delay: 0.08s; }
+.agent.is-stage.b5 .agent__done span:nth-child(3) { transition-delay: 0.16s; }
+.agent.is-stage:not(.b4) .agent__slot.is-pick { border-color: var(--line); background: none; box-shadow: none; }
+.agent.is-stage:not(.b4) .agent__slot.is-pick .agent__free { opacity: 1; }
+.agent.is-stage:not(.b4) .agent__slot.is-pick .agent__booked { opacity: 0; }
+.agent.is-stage .agent__slot.is-pick { transition: border-color 0.3s, background-color 0.3s, box-shadow 0.3s; }
+.agent.is-stage .agent__scan { display: block; position: absolute; inset-inline: 0; inset-block-start: 0; block-size: 3rem; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--ice) 22%, transparent), transparent);
+  opacity: var(--scan-o, 0); transform: translateY(var(--scan-y, 0px)); }
+
+/* phones: one step at a time so the pinned screen never overflows */
+@media (max-width: 899.98px) {
+  .agent.is-stage .agent__track { block-size: 330svh; }
+  .agent.is-stage .agent__grid { gap: var(--s4); }
+  .agent.is-stage .agent__copy .h2 { font-size: clamp(1.45rem, 1rem + 2.6vw, 2rem); }
+  .agent.is-stage .agent__eyebrow { display: none; }
+  .agent.is-stage .agent__flow { min-block-size: 3.6rem; }
+  .agent.is-stage .agent__step:not(.is-active) { display: none; }
+  .agent.is-stage .agent__clock { margin-block-start: var(--s2); }
+  .agent.is-stage .agent__demo { padding: var(--s4); gap: var(--s3); }
+  .agent.is-stage .agent__slot { min-block-size: 2.1rem; padding-block: 0.25rem; }
+  .agent.is-stage .agent__slot.is-busy:first-child { display: none; }
+  .agent.is-stage .agent__done span { padding: 0.2rem 0.55rem; font-size: 0.78rem; }
+}
+
 /* css/sections/call.css */
 /* #call — interactive call simulator (module: call-sim) */
 @property --call-a {
